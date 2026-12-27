@@ -1,0 +1,74 @@
+activity,transition_pair,transition_class,transition_count,unique_tasks,median_gap_minutes,mean_gap_minutes,p90_gap_minutes,total_gap_hours
+W_Assess potential fraud,suspend -> resume,SUSPENSION_TO_RESUME,996,280,576.91,1665.7578,4723.8997,27651.5799
+W_Assess potential fraud,resume -> suspend,RECORDED_ACTIVE_INTERVAL,726,195,0.9998,53.1493,134.5804,643.1066
+W_Assess potential fraud,schedule -> start,QUEUE_WAIT,324,324,0.0,47.6562,0.0002,257.3433
+W_Assess potential fraud,start -> suspend,RECORDED_ACTIVE_INTERVAL,312,302,0.5842,11.7793,10.944,61.2523
+W_Assess potential fraud,resume -> complete,RECORDED_ACTIVE_INTERVAL,242,242,0.5619,4.1324,9.6959,16.6672
+W_Assess potential fraud,suspend -> suspend,UNUSUAL_LIFECYCLE_EVENT,239,49,0.0001,0.0002,0.0005,0.0008
+W_Assess potential fraud,suspend -> ate_abort,SUSPENDED_UNTIL_TERMINAL,42,42,169.7926,927.1156,2498.4601,648.9809
+W_Assess potential fraud,start -> complete,RECORDED_ACTIVE_INTERVAL,40,40,0.473,3.2446,5.2308,2.1631
+W_Assess potential fraud,resume -> start,UNUSUAL_LIFECYCLE_EVENT,28,28,60.9946,86.137,238.2873,40.1973
+W_Assess potential fraud,schedule -> withdraw,TERMINATION_WITHOUT_START,3,3,910.4229,1763.7578,3464.0834,88.1879
+W_Assess potential fraud,start -> start,UNUSUAL_LIFECYCLE_EVENT,3,3,0.6024,60.4808,144.3464,3.024
+W_Call after offers,schedule -> start,QUEUE_WAIT,31430,31430,0.0,16.2428,0.0001,8508.5275
+W_Call after offers,start -> suspend,RECORDED_ACTIVE_INTERVAL,31196,31144,2.3541,8.3164,8.3284,4323.9842
+W_Call after offers,suspend -> ate_abort,SUSPENDED_UNTIL_TERMINAL,31085,31085,6820.168,15009.9383,38639.7069,7776398.8776
+W_Call after offers,suspend -> resume,SUSPENSION_TO_RESUME,29130,25118,5701.3523,5713.8207,7412.1653,2774059.9613
+W_Call after offers,resume -> suspend,RECORDED_ACTIVE_INTERVAL,29022,25069,0.4864,1.0785,1.1654,521.6591
+W_Call after offers,schedule -> withdraw,TERMINATION_WITHOUT_START,3176,3176,11682.647,18120.7012,38908.4916,959189.118
+W_Call after offers,suspend -> suspend,UNUSUAL_LIFECYCLE_EVENT,1000,372,0.0001,0.0002,0.0003,0.0028
+W_Call after offers,start -> complete,RECORDED_ACTIVE_INTERVAL,287,287,0.4367,3.0456,6.5489,14.5679
+W_Call after offers,resume -> complete,RECORDED_ACTIVE_INTERVAL,55,55,1.48,2.6366,7.5951,2.4169
+W_Call after offers,resume -> start,UNUSUAL_LIFECYCLE_EVENT,53,51,0.3476,2.6691,1.6322,2.3577
+W_Call after offers,start -> start,UNUSUAL_LIFECYCLE_EVENT,2,2,0.2551,0.2551,0.2854,0.0085
+W_Call incomplete files,suspend -> resume,SUSPENSION_TO_RESUME,39201,21121,143.1352,1553.5041,4463.3885,1014981.9025
+W_Call incomplete files,resume -> suspend,RECORDED_ACTIVE_INTERVAL,36562,19793,2.0459,4.2385,8.2429,2582.7884
+W_Call incomplete files,schedule -> start,QUEUE_WAIT,23055,23055,0.0,0.0001,0.0001,0.0217
+W_Call incomplete files,start -> suspend,RECORDED_ACTIVE_INTERVAL,22901,22760,0.5301,2.8736,3.9776,1096.8057
+W_Call incomplete files,suspend -> ate_abort,SUSPENDED_UNTIL_TERMINAL,20220,20220,1276.2737,3562.174,9754.2711,1200452.6316
+W_Call incomplete files,resume -> complete,RECORDED_ACTIVE_INTERVAL,2483,2483,3.5213,5.5579,11.4054,230.004
+W_Call incomplete files,suspend -> suspend,UNUSUAL_LIFECYCLE_EVENT,579,107,0.0001,0.0002,0.0003,0.0015
+W_Call incomplete files,start -> complete,RECORDED_ACTIVE_INTERVAL,310,310,0.5485,1.9771,4.7562,10.2152
+W_Call incomplete files,resume -> start,UNUSUAL_LIFECYCLE_EVENT,156,147,1.5539,9.4859,35.2971,24.6633
+W_Call incomplete files,start -> start,UNUSUAL_LIFECYCLE_EVENT,7,6,0.5032,3.3711,8.6245,0.3933
+W_Complete application,schedule -> start,QUEUE_WAIT,29669,29669,13.8348,892.202,2655.6753,441178.996
+W_Complete application,suspend -> resume,SUSPENSION_TO_RESUME,22652,11846,150.449,1208.2018,3040.5642,456136.4519
+W_Complete application,start -> suspend,RECORDED_ACTIVE_INTERVAL,17107,16994,1.2635,3.4793,5.8233,991.9931
+W_Complete application,resume -> suspend,RECORDED_ACTIVE_INTERVAL,16110,8288,1.2815,3.0466,5.0672,818.0251
+W_Complete application,start -> complete,RECORDED_ACTIVE_INTERVAL,12725,12725,9.5975,10.8703,18.8273,2305.4074
+W_Complete application,suspend -> ate_abort,SUSPENDED_UNTIL_TERMINAL,10565,10565,195.1576,1349.1872,3187.0825,237569.3786
+W_Complete application,resume -> complete,RECORDED_ACTIVE_INTERVAL,6379,6379,11.1711,12.2698,20.9756,1304.4893
+W_Complete application,schedule -> withdraw,TERMINATION_WITHOUT_START,1863,1863,1238.4646,1486.7006,3061.8213,46162.0536
+W_Complete application,resume -> start,UNUSUAL_LIFECYCLE_EVENT,163,141,0.811,3.9228,6.4519,10.6571
+W_Complete application,start -> start,UNUSUAL_LIFECYCLE_EVENT,86,64,0.7775,3.5512,8.8154,5.09
+W_Complete application,suspend -> suspend,UNUSUAL_LIFECYCLE_EVENT,49,43,0.0001,0.0003,0.0007,0.0002
+W_Handle leads,schedule -> withdraw,TERMINATION_WITHOUT_START,16802,16802,1.0436,1.519,1.4501,425.3626
+W_Handle leads,schedule -> start,QUEUE_WAIT,3644,3644,62.7933,341.1649,1010.7622,20720.0815
+W_Handle leads,start -> complete,RECORDED_ACTIVE_INTERVAL,2743,2743,1.16,1.6352,3.1714,74.7552
+W_Handle leads,suspend -> resume,SUSPENSION_TO_RESUME,1247,780,6.5827,55.6559,92.3494,1156.7145
+W_Handle leads,start -> suspend,RECORDED_ACTIVE_INTERVAL,909,906,0.7158,6.2624,4.536,94.8754
+W_Handle leads,resume -> complete,RECORDED_ACTIVE_INTERVAL,750,750,1.3018,1.7405,3.3024,21.756
+W_Handle leads,resume -> suspend,RECORDED_ACTIVE_INTERVAL,489,247,0.8064,6.5687,5.8164,53.5348
+W_Handle leads,suspend -> ate_abort,SUSPENDED_UNTIL_TERMINAL,151,151,0.3522,10.9297,1.3847,27.5063
+W_Handle leads,start -> start,UNUSUAL_LIFECYCLE_EVENT,75,43,0.1833,1.8477,2.5,2.3096
+W_Handle leads,resume -> start,UNUSUAL_LIFECYCLE_EVENT,8,7,0.744,6.0722,16.2761,0.8096
+W_Personal Loan collection,resume -> suspend,RECORDED_ACTIVE_INTERVAL,7,2,0.4192,0.6372,1.3746,0.0743
+W_Personal Loan collection,suspend -> resume,SUSPENSION_TO_RESUME,7,2,57380.2409,78329.2661,174325.4131,9138.4144
+W_Personal Loan collection,schedule -> start,QUEUE_WAIT,2,2,0.0001,0.0001,0.0001,0.0
+W_Personal Loan collection,start -> start,UNUSUAL_LIFECYCLE_EVENT,2,2,0.0769,0.0769,0.1006,0.0026
+W_Personal Loan collection,start -> suspend,RECORDED_ACTIVE_INTERVAL,2,2,0.2406,0.2406,0.338,0.008
+W_Shortened completion,schedule -> start,QUEUE_WAIT,74,74,0.0,0.0001,0.0001,0.0001
+W_Shortened completion,start -> suspend,RECORDED_ACTIVE_INTERVAL,74,74,0.7081,3.4686,10.5893,4.2779
+W_Shortened completion,resume -> suspend,RECORDED_ACTIVE_INTERVAL,7,6,3.4754,27.6324,62.3579,3.2238
+W_Shortened completion,suspend -> resume,SUSPENSION_TO_RESUME,7,6,161533.9203,114235.8628,176067.5299,13327.5173
+W_Shortened completion,start -> start,UNUSUAL_LIFECYCLE_EVENT,2,2,0.191,0.191,0.2794,0.0064
+W_Validate application,schedule -> start,QUEUE_WAIT,39012,39012,0.0,0.0001,0.0001,0.0384
+W_Validate application,start -> suspend,RECORDED_ACTIVE_INTERVAL,34891,34736,2.2358,5.0848,8.8456,2956.8918
+W_Validate application,suspend -> resume,SUSPENSION_TO_RESUME,33920,16407,235.8501,1457.2041,5431.3572,823806.0283
+W_Validate application,suspend -> ate_abort,SUSPENDED_UNTIL_TERMINAL,23161,23161,787.7834,1859.1459,5791.5713,717661.294
+W_Validate application,resume -> suspend,RECORDED_ACTIVE_INTERVAL,22193,12416,0.4347,7.8908,18.4314,2918.6787
+W_Validate application,resume -> complete,RECORDED_ACTIVE_INTERVAL,11320,11320,12.8442,15.6193,33.6282,2946.8503
+W_Validate application,start -> complete,RECORDED_ACTIVE_INTERVAL,4528,4528,1.793,3.718,9.0976,280.5853
+W_Validate application,suspend -> suspend,UNUSUAL_LIFECYCLE_EVENT,1027,199,0.0001,0.0002,0.0004,0.0032
+W_Validate application,resume -> start,UNUSUAL_LIFECYCLE_EVENT,407,404,35.0231,36.2852,77.3557,246.1349
+W_Validate application,start -> start,UNUSUAL_LIFECYCLE_EVENT,25,25,37.6681,42.0771,92.29,17.5321

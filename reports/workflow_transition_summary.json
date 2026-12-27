@@ -1,0 +1,19 @@
+{
+    "dataset": "BPI Challenge 2017",
+    "workflow_event_rows": 768823,
+    "inferred_task_instances": 149104,
+    "consecutive_transitions": 619719,
+    "negative_transition_durations": 0,
+    "anomalous_transition_counts": {
+        "resume -> start": 815,
+        "start -> start": 202,
+        "suspend -> suspend": 2894
+    },
+    "methodological_limitations": [
+        "Task instances are inferred, not source-system task IDs.",
+        "Consecutive event durations are not necessarily productive employee time.",
+        "Suspension time does not identify the reason for interruption.",
+        "Repeated lifecycle transitions are retained for audit purposes.",
+        "Activity-level intervals are different from full application turnaround time."
+    ]
+}

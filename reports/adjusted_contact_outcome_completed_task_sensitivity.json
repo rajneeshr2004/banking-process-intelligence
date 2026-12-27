@@ -1,0 +1,39 @@
+[
+    {
+        "activity": "W_Call after offers",
+        "eligible_applications": 22812,
+        "applications_with_one_completed_task": 20590,
+        "applications_with_two_or_more_completed_tasks": 2222,
+        "outcome_counts": {
+            "POSITIVE_OUTCOME": 17228,
+            "BANK_DECLINED": 3601,
+            "CUSTOMER_CANCELLED": 1983
+        },
+        "rare_loan_goals_pooled": [
+            "Business goal",
+            "Debt restructuring"
+        ],
+        "reference_outcome": "POSITIVE_OUTCOME",
+        "model_converged": true,
+        "pseudo_r_squared": 0.022158281693316018,
+        "task_definition": "Unique task instances with both schedule and terminal timestamps on or before application outcome."
+    },
+    {
+        "activity": "W_Call incomplete files",
+        "eligible_applications": 11651,
+        "applications_with_one_completed_task": 7871,
+        "applications_with_two_or_more_completed_tasks": 3780,
+        "outcome_counts": {
+            "POSITIVE_OUTCOME": 10075,
+            "BANK_DECLINED": 1231,
+            "CUSTOMER_CANCELLED": 345
+        },
+        "rare_loan_goals_pooled": [
+            "Business goal"
+        ],
+        "reference_outcome": "POSITIVE_OUTCOME",
+        "model_converged": true,
+        "pseudo_r_squared": 0.016789856990527263,
+        "task_definition": "Unique task instances with both schedule and terminal timestamps on or before application outcome."
+    }
+]

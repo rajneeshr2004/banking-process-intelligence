@@ -1,0 +1,45 @@
+[
+    {
+        "activity": "W_Call after offers",
+        "eligible_application_count": 31264,
+        "applications_with_one_task": 28067,
+        "applications_with_two_or_more_tasks": 3197,
+        "outcome_counts": {
+            "POSITIVE_OUTCOME": 17228,
+            "CUSTOMER_CANCELLED": 10321,
+            "BANK_DECLINED": 3715
+        },
+        "rare_loan_goals_pooled": [
+            "Business goal",
+            "Debt restructuring"
+        ],
+        "application_type_reference": "New credit",
+        "loan_goal_reference": "Car",
+        "outcome_reference": "POSITIVE_OUTCOME",
+        "requested_amount_zero_count": 3061,
+        "model_predictor_count": 17,
+        "model_converged": true,
+        "pseudo_r_squared": 0.0182567921454041
+    },
+    {
+        "activity": "W_Call incomplete files",
+        "eligible_application_count": 14958,
+        "applications_with_one_task": 9298,
+        "applications_with_two_or_more_tasks": 5660,
+        "outcome_counts": {
+            "POSITIVE_OUTCOME": 12647,
+            "BANK_DECLINED": 1356,
+            "CUSTOMER_CANCELLED": 955
+        },
+        "rare_loan_goals_pooled": [
+            "Business goal"
+        ],
+        "application_type_reference": "New credit",
+        "loan_goal_reference": "Car",
+        "outcome_reference": "POSITIVE_OUTCOME",
+        "requested_amount_zero_count": 1629,
+        "model_predictor_count": 17,
+        "model_converged": true,
+        "pseudo_r_squared": 0.015261501330715133
+    }
+]

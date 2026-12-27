@@ -1,0 +1,49 @@
+table Contact
+
+	column activity
+		dataType: string
+		sourceColumn: activity
+		summarizeBy: none
+
+	column outcome_label
+		dataType: string
+		sourceColumn: outcome_label
+		summarizeBy: none
+
+	column applications
+		dataType: int64
+		sourceColumn: applications
+		summarizeBy: none
+
+	column applications_with_multiple_tasks
+		dataType: int64
+		sourceColumn: applications_with_multiple_tasks
+		summarizeBy: none
+
+	column median_task_instances
+		dataType: int64
+		sourceColumn: median_task_instances
+		summarizeBy: none
+
+	column p90_task_instances
+		dataType: int64
+		sourceColumn: p90_task_instances
+		summarizeBy: none
+
+	column multiple_task_rate_percent
+		dataType: double
+		sourceColumn: multiple_task_rate_percent
+		summarizeBy: none
+
+	measure 'Repeated Task Rate' = MAX(Contact[multiple_task_rate_percent])
+		formatString: #,##0
+
+	partition Contact = m
+		mode: import
+		source =
+			let
+				Source = Csv.Document(File.Contents("C:\BankingProcessIntelligence\data\dashboard_ready\contact_followup_summary.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				Types = Table.TransformColumnTypes(Headers, {{"activity", type text}, {"outcome_label", type text}, {"applications", Int64.Type}, {"applications_with_multiple_tasks", Int64.Type}, {"median_task_instances", Int64.Type}, {"p90_task_instances", Int64.Type}, {"multiple_task_rate_percent", type number}}, "en-US")
+			in
+				Types

@@ -1,0 +1,65 @@
+table Applications
+
+	column application_type
+		dataType: string
+		sourceColumn: application_type
+		summarizeBy: none
+
+	column loan_goal
+		dataType: string
+		sourceColumn: loan_goal
+		summarizeBy: none
+
+	column outcome_label
+		dataType: string
+		sourceColumn: outcome_label
+		summarizeBy: none
+
+	column creation_month
+		dataType: string
+		sourceColumn: creation_month
+		summarizeBy: none
+
+	column applications
+		dataType: int64
+		sourceColumn: applications
+		summarizeBy: none
+
+	column requested_amount_median
+		dataType: double
+		sourceColumn: requested_amount_median
+		summarizeBy: none
+
+	measure 'Total Applications' = SUM(Applications[applications])
+		formatString: #,##0
+
+	measure 'Positive Outcomes' = CALCULATE([Total Applications], Applications[outcome_label] = "POSITIVE_OUTCOME")
+		formatString: #,##0
+
+	measure 'Customer Cancellations' = CALCULATE([Total Applications], Applications[outcome_label] = "CUSTOMER_CANCELLED")
+		formatString: #,##0
+
+	measure 'Bank Declines' = CALCULATE([Total Applications], Applications[outcome_label] = "BANK_DECLINED")
+		formatString: #,##0
+
+	measure 'Unclassified Applications' = CALCULATE([Total Applications], Applications[outcome_label] = "UNCLASSIFIED")
+		formatString: #,##0
+
+	measure 'Positive Outcome Share' = DIVIDE([Positive Outcomes], [Total Applications])
+		formatString: 0.0%
+
+	measure 'Customer Cancellation Share' = DIVIDE([Customer Cancellations], [Total Applications])
+		formatString: 0.0%
+
+	measure 'Bank Decline Share' = DIVIDE([Bank Declines], [Total Applications])
+		formatString: 0.0%
+
+	partition Applications = m
+		mode: import
+		source =
+			let
+				Source = Csv.Document(File.Contents("C:\BankingProcessIntelligence\data\dashboard_ready\application_outcome_cube.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				Types = Table.TransformColumnTypes(Headers, {{"application_type", type text}, {"loan_goal", type text}, {"outcome_label", type text}, {"creation_month", type text}, {"applications", Int64.Type}, {"requested_amount_median", type number}}, "en-US")
+			in
+				Types

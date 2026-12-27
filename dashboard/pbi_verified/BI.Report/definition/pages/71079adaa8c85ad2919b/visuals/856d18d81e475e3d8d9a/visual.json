@@ -1,0 +1,121 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "856d18d81e475e3d8d9a",
+  "position": {
+    "x": 450,
+    "y": 90,
+    "z": 1000,
+    "width": 790,
+    "height": 590,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Transitions"
+                    }
+                  },
+                  "Property": "transition_pair"
+                }
+              },
+              "queryRef": "Transitions.transition_pair",
+              "nativeQueryRef": "transition_pair",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Transitions"
+                    }
+                  },
+                  "Property": "transition_class"
+                }
+              },
+              "queryRef": "Transitions.transition_class",
+              "nativeQueryRef": "transition_class",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Transitions"
+                    }
+                  },
+                  "Property": "transition_count"
+                }
+              },
+              "queryRef": "Transitions.transition_count",
+              "nativeQueryRef": "transition_count",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Transitions"
+                    }
+                  },
+                  "Property": "median_gap_minutes"
+                }
+              },
+              "queryRef": "Transitions.median_gap_minutes",
+              "nativeQueryRef": "median_gap_minutes",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Transitions"
+                    }
+                  },
+                  "Property": "p90_gap_minutes"
+                }
+              },
+              "queryRef": "Transitions.p90_gap_minutes",
+              "nativeQueryRef": "p90_gap_minutes",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "objects": {},
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Transition intervals in minutes'"
+                }
+              }
+            },
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

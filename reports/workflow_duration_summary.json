@@ -1,0 +1,98 @@
+{
+    "dataset": "BPI Challenge 2017",
+    "task_population_counts": {
+        "all_inferred_tasks": 149104,
+        "closed_tasks": 148930,
+        "unclosed_tasks": 174,
+        "closed_tasks_with_start": 127086,
+        "closed_tasks_without_start": 21844,
+        "closed_tasks_with_recorded_suspension": 106794,
+        "all_tasks_with_start_including_unclosed": 127210,
+        "closed_without_start_terminal_transitions": {
+            "withdraw": 21844
+        }
+    },
+    "closed_started_task_queue_wait": {
+        "count": 127086,
+        "median_minutes": 0.0001,
+        "mean_minutes": 221.1866,
+        "p90_minutes": 723.0884,
+        "p95_minutes": 1666.0523,
+        "p99_minutes": 3843.5534
+    },
+    "closed_started_task_recorded_active_time": {
+        "count": 127086,
+        "median_minutes": 4.5042,
+        "mean_minutes": 11.6166,
+        "p90_minutes": 21.1726,
+        "total_hours": 24605.061
+    },
+    "closed_task_elapsed_time_all_closed": {
+        "count": 148930,
+        "median_minutes": 1565.4071,
+        "mean_minutes": 6653.1641,
+        "p90_minutes": 18803.3975
+    },
+    "closed_started_task_elapsed_time": {
+        "count": 127086,
+        "median_minutes": 2536.5733,
+        "mean_minutes": 7321.8439,
+        "p90_minutes": 20170.251
+    },
+    "closed_not_started_task_elapsed_time": {
+        "count": 21844,
+        "median_minutes": 1.1925,
+        "mean_minutes": 2762.8586,
+        "p90_minutes": 6033.3109
+    },
+    "closed_task_suspension_all_closed_tasks_including_zero": {
+        "count": 148930,
+        "median_minutes": 1153.8763,
+        "mean_minutes": 6049.2703,
+        "p90_minutes": 17201.0605,
+        "total_hours": 15015297.1818
+    },
+    "closed_task_suspension_among_suspended_tasks_only": {
+        "count": 106794,
+        "median_minutes": 3089.2217,
+        "mean_minutes": 8436.0341,
+        "p90_minutes": 25371.1209,
+        "total_hours": 15015297.1818
+    },
+    "elapsed_time_among_same_suspended_task_population": {
+        "count": 106794,
+        "median_minutes": 3901.8467,
+        "mean_minutes": 8622.3426,
+        "p90_minutes": 25509.5646
+    },
+    "data_quality_checks": {
+        "task_to_segment_active_duration_reconciliation_passed": true,
+        "maximum_active_duration_reconciliation_difference_minutes": 0.0004,
+        "elapsed_decomposition_for_closed_started_tasks_passed": true,
+        "maximum_elapsed_decomposition_residual_minutes": 0.0002,
+        "closed_tasks_with_suspension_exceeding_elapsed": 0,
+        "negative_active_segments": 0,
+        "negative_queue_durations": 0,
+        "negative_elapsed_durations": 0,
+        "reconstruction_audit_file_found": true
+    },
+    "metric_definitions": {
+        "queue_wait": "Schedule timestamp to first recorded start; reported among closed tasks with a start.",
+        "recorded_active_time": "Sum of recorded start/resume-to-suspend/terminal active segments; not guaranteed productive employee time.",
+        "task_elapsed_time": "Schedule timestamp to terminal timestamp for closed tasks.",
+        "recorded_suspension_time": "Completed suspend-to-resume intervals plus suspend-to-terminal intervals where observed.",
+        "suspension_cohort": "Closed tasks with at least one recorded suspend event; elapsed and suspension metrics use this same population.",
+        "resource_workload": "Recorded active segment time grouped by activity and resource; not resource utilisation."
+    },
+    "methodological_limitations": [
+        "Task instances are inferred upstream using application, activity and chronological lifecycle order; this analysis does not validate every reconstruction decision.",
+        "Inferred task instances are not source-system task IDs.",
+        "Recorded active intervals are not guaranteed productive employee time.",
+        "Queue wait is measured from schedule to first recorded start.",
+        "Elapsed time includes active, queue and recorded suspension intervals for closed started tasks, subject to timestamp rounding.",
+        "Tasks closed without a start are kept separate because they have no observed queue or active interval.",
+        "Open task intervals are censored and excluded from closed-task elapsed summaries.",
+        "Resource workload does not establish resource utilisation without a resource availability denominator.",
+        "Workflow task durations are not full loan application turnaround time."
+    ]
+}

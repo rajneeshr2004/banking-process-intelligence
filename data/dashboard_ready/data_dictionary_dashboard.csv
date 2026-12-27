@@ -1,0 +1,14 @@
+table,grain_or_definition,source
+application_outcome_cube.csv,"Distinct applications by type, goal, outcome and UTC creation month. Amount median is within each cell and is not additive.",applications.csv; application_outcomes.csv; events.csv
+outcomes_by_application_type.csv,Distinct applications grouped by application_type and outcome.,applications.csv; application_outcomes.csv
+outcomes_by_loan_goal.csv,Distinct applications grouped by loan_goal and outcome.,applications.csv; application_outcomes.csv
+application_volume_by_month.csv,Applications by UTC A_Create Application month.,events.csv; applications.csv
+workflow_overall_medians.csv,Medians across closed tasks with a recorded start; minutes. Not averages of activity medians.,workflow_task_instances.csv
+workflow_duration_by_activity.csv,Preserved activity-level task counts and duration statistics in minutes; cohort is encoded in each column name.,workflow_duration_by_activity.csv
+workflow_transition_overall.csv,"Preserved source report, at its original grain.",workflow_transition_overall.csv
+workflow_transition_by_activity.csv,"Preserved source report, at its original grain.",workflow_transition_by_activity.csv
+contact_followup_summary.csv,"Preserved source report, at its original grain.",contact_followup_repeat_summary.csv
+regression_primary_results.csv,Adjusted odds ratios for two or more versus one inferred task; positive outcome is the reference.,adjusted_contact_outcome_model_results.csv
+regression_robustness_comparison.csv,"Repeat-task coefficient under original, strict and one-second definitions.",adjusted_contact_outcome_model_results.csv; adjusted_contact_outcome_completed_task_sensitivity.csv; adjusted_contact_outcome_1sec_tolerance.csv
+process_variant_summary.csv,"Top 20 Application-origin activity sequences per case, in timestamp order; ties retain source order. Counts are applications.",events.csv
+process_activity_edges.csv,"Adjacent distinct activities in timestamp order within a case; event counts, with origin retained. Timestamp ties retain source order.",events.csv

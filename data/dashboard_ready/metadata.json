@@ -1,0 +1,96 @@
+{
+  "prepared_utc": "2026-12-27T14:29:43.166891+00:00",
+  "tables": {
+    "application_outcome_cube.csv": {
+      "source": "applications.csv; application_outcomes.csv; events.csv",
+      "transformation": "Distinct applications by type, goal, outcome and UTC creation month. Amount median is within each cell and is not additive.",
+      "rows": 757,
+      "metric_definition": "Distinct applications by type, goal, outcome and UTC creation month. Amount median is within each cell and is not additive."
+    },
+    "outcomes_by_application_type.csv": {
+      "source": "applications.csv; application_outcomes.csv",
+      "transformation": "Distinct applications grouped by application_type and outcome.",
+      "rows": 8,
+      "metric_definition": "Distinct applications grouped by application_type and outcome."
+    },
+    "outcomes_by_loan_goal.csv": {
+      "source": "applications.csv; application_outcomes.csv",
+      "transformation": "Distinct applications grouped by loan_goal and outcome.",
+      "rows": 48,
+      "metric_definition": "Distinct applications grouped by loan_goal and outcome."
+    },
+    "application_volume_by_month.csv": {
+      "source": "events.csv; applications.csv",
+      "transformation": "Applications by UTC A_Create Application month.",
+      "rows": 12,
+      "metric_definition": "Applications by UTC A_Create Application month."
+    },
+    "workflow_overall_medians.csv": {
+      "source": "workflow_task_instances.csv",
+      "transformation": "Medians across closed tasks with a recorded start; minutes. Not averages of activity medians.",
+      "rows": 1,
+      "metric_definition": "Medians across closed tasks with a recorded start; minutes. Not averages of activity medians."
+    },
+    "workflow_duration_by_activity.csv": {
+      "source": "workflow_duration_by_activity.csv",
+      "transformation": "Preserved activity-level task counts and duration statistics in minutes; cohort is encoded in each column name.",
+      "rows": 8,
+      "metric_definition": "Preserved activity-level task counts and duration statistics in minutes; cohort is encoded in each column name."
+    },
+    "workflow_transition_overall.csv": {
+      "source": "workflow_transition_overall.csv",
+      "transformation": "Preserved source report, at its original grain.",
+      "rows": 11,
+      "metric_definition": "Preserved source report, at its original grain."
+    },
+    "workflow_transition_by_activity.csv": {
+      "source": "workflow_transition_by_activity.csv",
+      "transformation": "Preserved source report, at its original grain.",
+      "rows": 73,
+      "metric_definition": "Preserved source report, at its original grain."
+    },
+    "contact_followup_summary.csv": {
+      "source": "contact_followup_repeat_summary.csv",
+      "transformation": "Preserved source report, at its original grain.",
+      "rows": 8,
+      "metric_definition": "Preserved source report, at its original grain."
+    },
+    "regression_primary_results.csv": {
+      "source": "adjusted_contact_outcome_model_results.csv",
+      "transformation": "Adjusted odds ratios for two or more versus one inferred task; positive outcome is the reference.",
+      "rows": 4,
+      "metric_definition": "Adjusted odds ratios for two or more versus one inferred task; positive outcome is the reference."
+    },
+    "regression_robustness_comparison.csv": {
+      "source": "adjusted_contact_outcome_model_results.csv; adjusted_contact_outcome_completed_task_sensitivity.csv; adjusted_contact_outcome_1sec_tolerance.csv",
+      "transformation": "Repeat-task coefficient under original, strict and one-second definitions.",
+      "rows": 12,
+      "metric_definition": "Repeat-task coefficient under original, strict and one-second definitions."
+    },
+    "process_variant_summary.csv": {
+      "source": "events.csv",
+      "transformation": "Top 20 Application-origin activity sequences per case, in timestamp order; ties retain source order. Counts are applications.",
+      "rows": 20,
+      "metric_definition": "Top 20 Application-origin activity sequences per case, in timestamp order; ties retain source order. Counts are applications."
+    },
+    "process_activity_edges.csv": {
+      "source": "events.csv",
+      "transformation": "Adjacent distinct activities in timestamp order within a case; event counts, with origin retained. Timestamp ties retain source order.",
+      "rows": 165,
+      "metric_definition": "Adjacent distinct activities in timestamp order within a case; event counts, with origin retained. Timestamp ties retain source order."
+    },
+    "data_dictionary_dashboard.csv": {
+      "source": "generated table metadata",
+      "transformation": "Table-level reporting definitions and source lineage.",
+      "rows": 13,
+      "metric_definition": "Table-level reporting definitions and source lineage."
+    }
+  },
+  "validation": {
+    "applications": true,
+    "events": true,
+    "tasks": true,
+    "closed": true,
+    "unclosed": true
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "9dc5216f4c0b5326ac49",
+  "position": {
+    "x": 450,
+    "y": 90,
+    "z": 1000,
+    "width": 790,
+    "height": 570,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Models"
+                    }
+                  },
+                  "Property": "activity"
+                }
+              },
+              "queryRef": "Models.activity",
+              "nativeQueryRef": "activity",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Models"
+                    }
+                  },
+                  "Property": "outcome_vs_reference"
+                }
+              },
+              "queryRef": "Models.outcome_vs_reference",
+              "nativeQueryRef": "outcome_vs_reference",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Models"
+                    }
+                  },
+                  "Property": "definition"
+                }
+              },
+              "queryRef": "Models.definition",
+              "nativeQueryRef": "definition",
+              "active": true
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Models"
+                    }
+                  },
+                  "Property": "Adjusted Odds Ratio"
+                }
+              },
+              "queryRef": "Models.Adjusted Odds Ratio",
+              "nativeQueryRef": "Adjusted Odds Ratio",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Models"
+                    }
+                  },
+                  "Property": "ci_95_lower"
+                }
+              },
+              "queryRef": "Models.ci_95_lower",
+              "nativeQueryRef": "ci_95_lower",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Models"
+                    }
+                  },
+                  "Property": "ci_95_upper"
+                }
+              },
+              "queryRef": "Models.ci_95_upper",
+              "nativeQueryRef": "ci_95_upper",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Models"
+                    }
+                  },
+                  "Property": "p_value"
+                }
+              },
+              "queryRef": "Models.p_value",
+              "nativeQueryRef": "p_value",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Models"
+                    }
+                  },
+                  "Property": "sample_size"
+                }
+              },
+              "queryRef": "Models.sample_size",
+              "nativeQueryRef": "sample_size",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "objects": {},
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Adjusted odds ratios and sensitivity'"
+                }
+              }
+            },
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,263 @@
+{
+    "dataset": "BPI Challenge 2017",
+    "applications": 31509,
+    "event_rows": 1202267,
+    "unique_applications_in_event_table": 31509,
+    "case_reconciliation": {
+        "applications_missing_from_events": 0,
+        "extra_applications_in_events": 0,
+        "event_count_mismatches": 0
+    },
+    "application_outcomes": {
+        "unique_applications_by_status": {
+            "A_Denied": 3752,
+            "A_Pending": 17228,
+            "A_Cancelled": 10431
+        },
+        "terminal_status_event_counts": {
+            "A_Pending": 17228,
+            "A_Denied": 3753,
+            "A_Cancelled": 10431
+        },
+        "outcome_label_counts": {
+            "POSITIVE_OUTCOME": 17228,
+            "BANK_DECLINED": 3752,
+            "CUSTOMER_CANCELLED": 10431,
+            "UNCLASSIFIED": 98
+        },
+        "applications_without_terminal_status": 98,
+        "applications_with_multiple_terminal_statuses": 0,
+        "status_overlaps": {
+            "A_Denied vs A_Pending": 0,
+            "A_Denied vs A_Cancelled": 0,
+            "A_Pending vs A_Cancelled": 0
+        },
+        "invalid_terminal_timestamps": 0
+    },
+    "other_application_activity_counts": {
+        "A_Accepted": 31509,
+        "A_Complete": 31362
+    },
+    "workflow_lifecycle_event_counts": {
+        "ate_abort": 85224,
+        "complete": 41862,
+        "resume": 127160,
+        "schedule": 149104,
+        "start": 128227,
+        "suspend": 215402,
+        "withdraw": 21844
+    },
+    "workflow_activity_lifecycle_pairs": {
+        "W_Handle leads|schedule": {
+            "event_count": 20446,
+            "unique_applications": 20423
+        },
+        "W_Handle leads|withdraw": {
+            "event_count": 16802,
+            "unique_applications": 16802
+        },
+        "W_Complete application|schedule": {
+            "event_count": 31532,
+            "unique_applications": 31509
+        },
+        "W_Complete application|start": {
+            "event_count": 29918,
+            "unique_applications": 29646
+        },
+        "W_Complete application|suspend": {
+            "event_count": 33266,
+            "unique_applications": 16977
+        },
+        "W_Complete application|ate_abort": {
+            "event_count": 10565,
+            "unique_applications": 10555
+        },
+        "W_Call after offers|schedule": {
+            "event_count": 34656,
+            "unique_applications": 31362
+        },
+        "W_Call after offers|start": {
+            "event_count": 31485,
+            "unique_applications": 31362
+        },
+        "W_Call after offers|suspend": {
+            "event_count": 61218,
+            "unique_applications": 31079
+        },
+        "W_Call after offers|resume": {
+            "event_count": 29130,
+            "unique_applications": 25113
+        },
+        "W_Call after offers|ate_abort": {
+            "event_count": 31085,
+            "unique_applications": 31027
+        },
+        "W_Validate application|schedule": {
+            "event_count": 39012,
+            "unique_applications": 21870
+        },
+        "W_Validate application|start": {
+            "event_count": 39444,
+            "unique_applications": 21870
+        },
+        "W_Validate application|suspend": {
+            "event_count": 58111,
+            "unique_applications": 21696
+        },
+        "W_Validate application|ate_abort": {
+            "event_count": 23161,
+            "unique_applications": 16159
+        },
+        "W_Call incomplete files|schedule": {
+            "event_count": 23055,
+            "unique_applications": 15003
+        },
+        "W_Call incomplete files|start": {
+            "event_count": 23218,
+            "unique_applications": 15003
+        },
+        "W_Call incomplete files|suspend": {
+            "event_count": 60042,
+            "unique_applications": 14931
+        },
+        "W_Call incomplete files|resume": {
+            "event_count": 39201,
+            "unique_applications": 14517
+        },
+        "W_Call incomplete files|ate_abort": {
+            "event_count": 20220,
+            "unique_applications": 13633
+        },
+        "W_Complete application|resume": {
+            "event_count": 22652,
+            "unique_applications": 11842
+        },
+        "W_Complete application|complete": {
+            "event_count": 19104,
+            "unique_applications": 19102
+        },
+        "W_Validate application|resume": {
+            "event_count": 33920,
+            "unique_applications": 11535
+        },
+        "W_Validate application|complete": {
+            "event_count": 15848,
+            "unique_applications": 10912
+        },
+        "W_Handle leads|start": {
+            "event_count": 3727,
+            "unique_applications": 3643
+        },
+        "W_Handle leads|complete": {
+            "event_count": 3493,
+            "unique_applications": 3493
+        },
+        "W_Complete application|withdraw": {
+            "event_count": 1863,
+            "unique_applications": 1863
+        },
+        "W_Call incomplete files|complete": {
+            "event_count": 2793,
+            "unique_applications": 2660
+        },
+        "W_Call after offers|complete": {
+            "event_count": 342,
+            "unique_applications": 341
+        },
+        "W_Handle leads|suspend": {
+            "event_count": 1398,
+            "unique_applications": 905
+        },
+        "W_Handle leads|resume": {
+            "event_count": 1247,
+            "unique_applications": 780
+        },
+        "W_Handle leads|ate_abort": {
+            "event_count": 151,
+            "unique_applications": 151
+        },
+        "W_Assess potential fraud|schedule": {
+            "event_count": 327,
+            "unique_applications": 303
+        },
+        "W_Assess potential fraud|start": {
+            "event_count": 355,
+            "unique_applications": 301
+        },
+        "W_Assess potential fraud|suspend": {
+            "event_count": 1277,
+            "unique_applications": 292
+        },
+        "W_Assess potential fraud|resume": {
+            "event_count": 996,
+            "unique_applications": 273
+        },
+        "W_Assess potential fraud|complete": {
+            "event_count": 282,
+            "unique_applications": 268
+        },
+        "W_Personal Loan collection|schedule": {
+            "event_count": 2,
+            "unique_applications": 2
+        },
+        "W_Personal Loan collection|start": {
+            "event_count": 4,
+            "unique_applications": 2
+        },
+        "W_Personal Loan collection|suspend": {
+            "event_count": 9,
+            "unique_applications": 2
+        },
+        "W_Personal Loan collection|resume": {
+            "event_count": 7,
+            "unique_applications": 2
+        },
+        "W_Assess potential fraud|ate_abort": {
+            "event_count": 42,
+            "unique_applications": 42
+        },
+        "W_Shortened completion |schedule": {
+            "event_count": 74,
+            "unique_applications": 74
+        },
+        "W_Shortened completion |start": {
+            "event_count": 76,
+            "unique_applications": 74
+        },
+        "W_Shortened completion |suspend": {
+            "event_count": 81,
+            "unique_applications": 74
+        },
+        "W_Shortened completion |resume": {
+            "event_count": 7,
+            "unique_applications": 6
+        },
+        "W_Assess potential fraud|withdraw": {
+            "event_count": 3,
+            "unique_applications": 3
+        },
+        "W_Call after offers|withdraw": {
+            "event_count": 3176,
+            "unique_applications": 3176
+        }
+    },
+    "offer_relationships": {
+        "unique_offer_ids": 42995,
+        "applications_with_offers": 31509,
+        "applications_with_multiple_offers": 8559,
+        "maximum_offers_per_application": 10,
+        "offer_ids_linked_to_multiple_applications": 0,
+        "offer_count_distribution": {
+            "1": 22950,
+            "2": 6578,
+            "3": 1348,
+            "4": 443,
+            "5": 126,
+            "6": 30,
+            "7": 16,
+            "8": 13,
+            "9": 3,
+            "10": 2
+        }
+    }
+}

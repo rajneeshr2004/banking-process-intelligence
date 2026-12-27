@@ -1,0 +1,24 @@
+table Monthly
+
+	column creation_month
+		dataType: string
+		sourceColumn: creation_month
+		summarizeBy: none
+
+	column applications
+		dataType: int64
+		sourceColumn: applications
+		summarizeBy: none
+
+	measure 'Monthly Applications' = SUM(Monthly[applications])
+		formatString: #,##0
+
+	partition Monthly = m
+		mode: import
+		source =
+			let
+				Source = Csv.Document(File.Contents("C:\BankingProcessIntelligence\data\dashboard_ready\application_volume_by_month.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				Types = Table.TransformColumnTypes(Headers, {{"creation_month", type text}, {"applications", Int64.Type}}, "en-US")
+			in
+				Types

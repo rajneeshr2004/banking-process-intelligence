@@ -1,0 +1,758 @@
+application_type,loan_goal,outcome_label,creation_month,applications,requested_amount_median
+Limit raise,Boat,CUSTOMER_CANCELLED,2016-03,2,10000.0
+Limit raise,Boat,CUSTOMER_CANCELLED,2016-04,1,20000.0
+Limit raise,Boat,CUSTOMER_CANCELLED,2016-05,1,0.0
+Limit raise,Boat,CUSTOMER_CANCELLED,2016-09,1,75000.0
+Limit raise,Boat,POSITIVE_OUTCOME,2016-01,1,7000.0
+Limit raise,Boat,POSITIVE_OUTCOME,2016-02,2,36000.0
+Limit raise,Boat,POSITIVE_OUTCOME,2016-04,1,25500.0
+Limit raise,Boat,POSITIVE_OUTCOME,2016-06,3,40000.0
+Limit raise,Boat,POSITIVE_OUTCOME,2016-07,4,26250.0
+Limit raise,Boat,POSITIVE_OUTCOME,2016-08,2,30000.0
+Limit raise,Boat,POSITIVE_OUTCOME,2016-09,2,15250.0
+Limit raise,Boat,POSITIVE_OUTCOME,2016-10,1,35000.0
+Limit raise,Business goal,BANK_DECLINED,2016-06,2,40500.0
+Limit raise,Business goal,CUSTOMER_CANCELLED,2016-04,1,30000.0
+Limit raise,Business goal,CUSTOMER_CANCELLED,2016-11,1,0.0
+Limit raise,Business goal,POSITIVE_OUTCOME,2016-01,1,50000.0
+Limit raise,Car,BANK_DECLINED,2016-01,4,18500.0
+Limit raise,Car,BANK_DECLINED,2016-02,3,8600.0
+Limit raise,Car,BANK_DECLINED,2016-03,3,20000.0
+Limit raise,Car,BANK_DECLINED,2016-04,6,17000.0
+Limit raise,Car,BANK_DECLINED,2016-05,2,18250.0
+Limit raise,Car,BANK_DECLINED,2016-06,2,18500.0
+Limit raise,Car,BANK_DECLINED,2016-07,3,11500.0
+Limit raise,Car,BANK_DECLINED,2016-08,4,23500.0
+Limit raise,Car,BANK_DECLINED,2016-09,3,20000.0
+Limit raise,Car,BANK_DECLINED,2016-10,4,13975.0
+Limit raise,Car,BANK_DECLINED,2016-11,2,24500.0
+Limit raise,Car,BANK_DECLINED,2016-12,2,5000.0
+Limit raise,Car,CUSTOMER_CANCELLED,2016-01,18,16000.0
+Limit raise,Car,CUSTOMER_CANCELLED,2016-02,14,15000.0
+Limit raise,Car,CUSTOMER_CANCELLED,2016-03,11,23000.0
+Limit raise,Car,CUSTOMER_CANCELLED,2016-04,16,15500.0
+Limit raise,Car,CUSTOMER_CANCELLED,2016-05,19,15000.0
+Limit raise,Car,CUSTOMER_CANCELLED,2016-06,17,10000.0
+Limit raise,Car,CUSTOMER_CANCELLED,2016-07,13,18000.0
+Limit raise,Car,CUSTOMER_CANCELLED,2016-08,16,22500.0
+Limit raise,Car,CUSTOMER_CANCELLED,2016-09,12,15000.0
+Limit raise,Car,CUSTOMER_CANCELLED,2016-10,9,18000.0
+Limit raise,Car,CUSTOMER_CANCELLED,2016-11,8,9900.0
+Limit raise,Car,CUSTOMER_CANCELLED,2016-12,21,15000.0
+Limit raise,Car,POSITIVE_OUTCOME,2016-01,74,15000.0
+Limit raise,Car,POSITIVE_OUTCOME,2016-02,59,16000.0
+Limit raise,Car,POSITIVE_OUTCOME,2016-03,66,17750.0
+Limit raise,Car,POSITIVE_OUTCOME,2016-04,39,15000.0
+Limit raise,Car,POSITIVE_OUTCOME,2016-05,61,15000.0
+Limit raise,Car,POSITIVE_OUTCOME,2016-06,53,15000.0
+Limit raise,Car,POSITIVE_OUTCOME,2016-07,52,20000.0
+Limit raise,Car,POSITIVE_OUTCOME,2016-08,61,18000.0
+Limit raise,Car,POSITIVE_OUTCOME,2016-09,49,20000.0
+Limit raise,Car,POSITIVE_OUTCOME,2016-10,45,15000.0
+Limit raise,Car,POSITIVE_OUTCOME,2016-11,46,17000.0
+Limit raise,Car,POSITIVE_OUTCOME,2016-12,46,17500.0
+Limit raise,Car,UNCLASSIFIED,2016-12,1,75000.0
+Limit raise,Caravan / Camper,BANK_DECLINED,2016-01,1,25000.0
+Limit raise,Caravan / Camper,BANK_DECLINED,2016-02,2,31500.0
+Limit raise,Caravan / Camper,BANK_DECLINED,2016-09,2,33000.0
+Limit raise,Caravan / Camper,CUSTOMER_CANCELLED,2016-02,1,27500.0
+Limit raise,Caravan / Camper,CUSTOMER_CANCELLED,2016-04,1,13000.0
+Limit raise,Caravan / Camper,CUSTOMER_CANCELLED,2016-08,2,8500.0
+Limit raise,Caravan / Camper,CUSTOMER_CANCELLED,2016-09,2,12500.0
+Limit raise,Caravan / Camper,CUSTOMER_CANCELLED,2016-10,3,12000.0
+Limit raise,Caravan / Camper,POSITIVE_OUTCOME,2016-01,3,19900.0
+Limit raise,Caravan / Camper,POSITIVE_OUTCOME,2016-02,4,16500.0
+Limit raise,Caravan / Camper,POSITIVE_OUTCOME,2016-03,4,12500.0
+Limit raise,Caravan / Camper,POSITIVE_OUTCOME,2016-04,3,21000.0
+Limit raise,Caravan / Camper,POSITIVE_OUTCOME,2016-05,3,20000.0
+Limit raise,Caravan / Camper,POSITIVE_OUTCOME,2016-06,6,16500.0
+Limit raise,Caravan / Camper,POSITIVE_OUTCOME,2016-07,1,0.0
+Limit raise,Caravan / Camper,POSITIVE_OUTCOME,2016-08,2,46000.0
+Limit raise,Caravan / Camper,POSITIVE_OUTCOME,2016-09,2,15750.0
+Limit raise,Caravan / Camper,POSITIVE_OUTCOME,2016-10,3,6000.0
+Limit raise,Caravan / Camper,POSITIVE_OUTCOME,2016-12,2,29000.0
+Limit raise,Existing loan takeover,BANK_DECLINED,2016-01,1,42000.0
+Limit raise,Existing loan takeover,BANK_DECLINED,2016-02,1,71000.0
+Limit raise,Existing loan takeover,BANK_DECLINED,2016-03,5,11500.0
+Limit raise,Existing loan takeover,BANK_DECLINED,2016-04,2,37500.0
+Limit raise,Existing loan takeover,BANK_DECLINED,2016-05,2,19000.0
+Limit raise,Existing loan takeover,BANK_DECLINED,2016-07,2,13500.0
+Limit raise,Existing loan takeover,BANK_DECLINED,2016-08,1,30000.0
+Limit raise,Existing loan takeover,BANK_DECLINED,2016-09,2,7500.0
+Limit raise,Existing loan takeover,BANK_DECLINED,2016-10,4,20000.0
+Limit raise,Existing loan takeover,BANK_DECLINED,2016-11,2,19000.0
+Limit raise,Existing loan takeover,BANK_DECLINED,2016-12,1,22000.0
+Limit raise,Existing loan takeover,CUSTOMER_CANCELLED,2016-01,4,16250.0
+Limit raise,Existing loan takeover,CUSTOMER_CANCELLED,2016-02,5,20000.0
+Limit raise,Existing loan takeover,CUSTOMER_CANCELLED,2016-03,5,10000.0
+Limit raise,Existing loan takeover,CUSTOMER_CANCELLED,2016-04,8,19500.0
+Limit raise,Existing loan takeover,CUSTOMER_CANCELLED,2016-05,4,13250.0
+Limit raise,Existing loan takeover,CUSTOMER_CANCELLED,2016-06,3,18500.0
+Limit raise,Existing loan takeover,CUSTOMER_CANCELLED,2016-07,5,15000.0
+Limit raise,Existing loan takeover,CUSTOMER_CANCELLED,2016-08,3,25000.0
+Limit raise,Existing loan takeover,CUSTOMER_CANCELLED,2016-09,4,17500.0
+Limit raise,Existing loan takeover,CUSTOMER_CANCELLED,2016-10,4,21500.0
+Limit raise,Existing loan takeover,CUSTOMER_CANCELLED,2016-11,6,15250.0
+Limit raise,Existing loan takeover,CUSTOMER_CANCELLED,2016-12,3,6500.0
+Limit raise,Existing loan takeover,POSITIVE_OUTCOME,2016-01,15,18000.0
+Limit raise,Existing loan takeover,POSITIVE_OUTCOME,2016-02,20,21000.0
+Limit raise,Existing loan takeover,POSITIVE_OUTCOME,2016-03,15,18000.0
+Limit raise,Existing loan takeover,POSITIVE_OUTCOME,2016-04,14,16000.0
+Limit raise,Existing loan takeover,POSITIVE_OUTCOME,2016-05,13,25000.0
+Limit raise,Existing loan takeover,POSITIVE_OUTCOME,2016-06,13,15500.0
+Limit raise,Existing loan takeover,POSITIVE_OUTCOME,2016-07,13,25000.0
+Limit raise,Existing loan takeover,POSITIVE_OUTCOME,2016-08,24,18200.0
+Limit raise,Existing loan takeover,POSITIVE_OUTCOME,2016-09,15,16000.0
+Limit raise,Existing loan takeover,POSITIVE_OUTCOME,2016-10,10,19000.0
+Limit raise,Existing loan takeover,POSITIVE_OUTCOME,2016-11,14,15000.0
+Limit raise,Existing loan takeover,POSITIVE_OUTCOME,2016-12,13,17500.0
+Limit raise,Existing loan takeover,UNCLASSIFIED,2016-12,1,20000.0
+Limit raise,Extra spending limit,BANK_DECLINED,2016-02,1,33000.0
+Limit raise,Extra spending limit,BANK_DECLINED,2016-06,1,75000.0
+Limit raise,Extra spending limit,BANK_DECLINED,2016-08,1,12500.0
+Limit raise,Extra spending limit,BANK_DECLINED,2016-09,3,11500.0
+Limit raise,Extra spending limit,BANK_DECLINED,2016-10,1,35000.0
+Limit raise,Extra spending limit,CUSTOMER_CANCELLED,2016-01,2,10500.0
+Limit raise,Extra spending limit,CUSTOMER_CANCELLED,2016-03,5,7000.0
+Limit raise,Extra spending limit,CUSTOMER_CANCELLED,2016-04,5,11000.0
+Limit raise,Extra spending limit,CUSTOMER_CANCELLED,2016-05,1,26000.0
+Limit raise,Extra spending limit,CUSTOMER_CANCELLED,2016-06,3,10000.0
+Limit raise,Extra spending limit,CUSTOMER_CANCELLED,2016-07,5,12500.0
+Limit raise,Extra spending limit,CUSTOMER_CANCELLED,2016-08,3,25000.0
+Limit raise,Extra spending limit,CUSTOMER_CANCELLED,2016-09,2,38000.0
+Limit raise,Extra spending limit,CUSTOMER_CANCELLED,2016-10,3,7000.0
+Limit raise,Extra spending limit,CUSTOMER_CANCELLED,2016-11,2,13750.0
+Limit raise,Extra spending limit,CUSTOMER_CANCELLED,2016-12,9,24500.0
+Limit raise,Extra spending limit,POSITIVE_OUTCOME,2016-01,7,10000.0
+Limit raise,Extra spending limit,POSITIVE_OUTCOME,2016-02,7,23000.0
+Limit raise,Extra spending limit,POSITIVE_OUTCOME,2016-03,3,23500.0
+Limit raise,Extra spending limit,POSITIVE_OUTCOME,2016-04,9,15000.0
+Limit raise,Extra spending limit,POSITIVE_OUTCOME,2016-05,11,17000.0
+Limit raise,Extra spending limit,POSITIVE_OUTCOME,2016-06,16,14000.0
+Limit raise,Extra spending limit,POSITIVE_OUTCOME,2016-07,12,10000.0
+Limit raise,Extra spending limit,POSITIVE_OUTCOME,2016-08,12,18000.0
+Limit raise,Extra spending limit,POSITIVE_OUTCOME,2016-09,13,12500.0
+Limit raise,Extra spending limit,POSITIVE_OUTCOME,2016-10,13,15000.0
+Limit raise,Extra spending limit,POSITIVE_OUTCOME,2016-11,10,25000.0
+Limit raise,Extra spending limit,POSITIVE_OUTCOME,2016-12,8,16500.0
+Limit raise,Home improvement,BANK_DECLINED,2016-01,5,23000.0
+Limit raise,Home improvement,BANK_DECLINED,2016-02,6,24000.0
+Limit raise,Home improvement,BANK_DECLINED,2016-03,7,12500.0
+Limit raise,Home improvement,BANK_DECLINED,2016-04,2,19500.0
+Limit raise,Home improvement,BANK_DECLINED,2016-05,2,27500.0
+Limit raise,Home improvement,BANK_DECLINED,2016-06,3,12500.0
+Limit raise,Home improvement,BANK_DECLINED,2016-07,4,27500.0
+Limit raise,Home improvement,BANK_DECLINED,2016-08,10,22500.0
+Limit raise,Home improvement,BANK_DECLINED,2016-09,5,9000.0
+Limit raise,Home improvement,BANK_DECLINED,2016-10,9,10000.0
+Limit raise,Home improvement,BANK_DECLINED,2016-11,8,16000.0
+Limit raise,Home improvement,BANK_DECLINED,2016-12,4,18000.0
+Limit raise,Home improvement,CUSTOMER_CANCELLED,2016-01,18,17500.0
+Limit raise,Home improvement,CUSTOMER_CANCELLED,2016-02,26,17500.0
+Limit raise,Home improvement,CUSTOMER_CANCELLED,2016-03,14,16000.0
+Limit raise,Home improvement,CUSTOMER_CANCELLED,2016-04,22,17500.0
+Limit raise,Home improvement,CUSTOMER_CANCELLED,2016-05,14,16750.0
+Limit raise,Home improvement,CUSTOMER_CANCELLED,2016-06,11,25000.0
+Limit raise,Home improvement,CUSTOMER_CANCELLED,2016-07,20,14500.0
+Limit raise,Home improvement,CUSTOMER_CANCELLED,2016-08,22,17000.0
+Limit raise,Home improvement,CUSTOMER_CANCELLED,2016-09,13,25000.0
+Limit raise,Home improvement,CUSTOMER_CANCELLED,2016-10,13,22500.0
+Limit raise,Home improvement,CUSTOMER_CANCELLED,2016-11,14,22500.0
+Limit raise,Home improvement,CUSTOMER_CANCELLED,2016-12,6,16250.0
+Limit raise,Home improvement,POSITIVE_OUTCOME,2016-01,61,25000.0
+Limit raise,Home improvement,POSITIVE_OUTCOME,2016-02,68,16500.0
+Limit raise,Home improvement,POSITIVE_OUTCOME,2016-03,67,17500.0
+Limit raise,Home improvement,POSITIVE_OUTCOME,2016-04,49,17500.0
+Limit raise,Home improvement,POSITIVE_OUTCOME,2016-05,45,15500.0
+Limit raise,Home improvement,POSITIVE_OUTCOME,2016-06,72,20000.0
+Limit raise,Home improvement,POSITIVE_OUTCOME,2016-07,73,18500.0
+Limit raise,Home improvement,POSITIVE_OUTCOME,2016-08,87,15000.0
+Limit raise,Home improvement,POSITIVE_OUTCOME,2016-09,73,20000.0
+Limit raise,Home improvement,POSITIVE_OUTCOME,2016-10,81,20000.0
+Limit raise,Home improvement,POSITIVE_OUTCOME,2016-11,48,20000.0
+Limit raise,Home improvement,POSITIVE_OUTCOME,2016-12,51,23500.0
+Limit raise,Motorcycle,BANK_DECLINED,2016-03,1,6000.0
+Limit raise,Motorcycle,BANK_DECLINED,2016-06,1,25000.0
+Limit raise,Motorcycle,CUSTOMER_CANCELLED,2016-03,1,10000.0
+Limit raise,Motorcycle,CUSTOMER_CANCELLED,2016-04,2,10000.0
+Limit raise,Motorcycle,CUSTOMER_CANCELLED,2016-08,1,35000.0
+Limit raise,Motorcycle,CUSTOMER_CANCELLED,2016-09,1,0.0
+Limit raise,Motorcycle,POSITIVE_OUTCOME,2016-01,1,50000.0
+Limit raise,Motorcycle,POSITIVE_OUTCOME,2016-03,4,19000.0
+Limit raise,Motorcycle,POSITIVE_OUTCOME,2016-04,2,13500.0
+Limit raise,Motorcycle,POSITIVE_OUTCOME,2016-05,2,24000.0
+Limit raise,Motorcycle,POSITIVE_OUTCOME,2016-06,3,12500.0
+Limit raise,Motorcycle,POSITIVE_OUTCOME,2016-07,2,10000.0
+Limit raise,Motorcycle,POSITIVE_OUTCOME,2016-08,1,0.0
+Limit raise,Motorcycle,POSITIVE_OUTCOME,2016-10,2,22500.0
+Limit raise,Motorcycle,POSITIVE_OUTCOME,2016-11,1,11000.0
+Limit raise,Not speficied,BANK_DECLINED,2016-01,1,6000.0
+Limit raise,Not speficied,BANK_DECLINED,2016-11,2,22500.0
+Limit raise,Not speficied,BANK_DECLINED,2016-12,1,15000.0
+Limit raise,Not speficied,CUSTOMER_CANCELLED,2016-01,1,29000.0
+Limit raise,Not speficied,CUSTOMER_CANCELLED,2016-08,1,45000.0
+Limit raise,Not speficied,CUSTOMER_CANCELLED,2016-09,2,21200.0
+Limit raise,Not speficied,CUSTOMER_CANCELLED,2016-10,1,17000.0
+Limit raise,Not speficied,CUSTOMER_CANCELLED,2016-11,1,28000.0
+Limit raise,Not speficied,CUSTOMER_CANCELLED,2016-12,1,15000.0
+Limit raise,Not speficied,POSITIVE_OUTCOME,2016-01,2,35000.0
+Limit raise,Not speficied,POSITIVE_OUTCOME,2016-02,2,16000.0
+Limit raise,Not speficied,POSITIVE_OUTCOME,2016-03,2,22250.0
+Limit raise,Not speficied,POSITIVE_OUTCOME,2016-06,1,75000.0
+Limit raise,Not speficied,POSITIVE_OUTCOME,2016-07,2,14750.0
+Limit raise,Not speficied,POSITIVE_OUTCOME,2016-08,4,12000.0
+Limit raise,Not speficied,POSITIVE_OUTCOME,2016-10,5,20000.0
+Limit raise,Not speficied,POSITIVE_OUTCOME,2016-11,3,30000.0
+Limit raise,Not speficied,POSITIVE_OUTCOME,2016-12,1,40000.0
+Limit raise,"Other, see explanation",BANK_DECLINED,2016-01,1,15000.0
+Limit raise,"Other, see explanation",BANK_DECLINED,2016-02,3,16000.0
+Limit raise,"Other, see explanation",BANK_DECLINED,2016-03,3,20000.0
+Limit raise,"Other, see explanation",BANK_DECLINED,2016-04,1,43000.0
+Limit raise,"Other, see explanation",BANK_DECLINED,2016-05,1,32000.0
+Limit raise,"Other, see explanation",BANK_DECLINED,2016-06,1,20000.0
+Limit raise,"Other, see explanation",BANK_DECLINED,2016-07,3,13500.0
+Limit raise,"Other, see explanation",BANK_DECLINED,2016-08,3,0.0
+Limit raise,"Other, see explanation",BANK_DECLINED,2016-09,3,28000.0
+Limit raise,"Other, see explanation",BANK_DECLINED,2016-10,6,21250.0
+Limit raise,"Other, see explanation",BANK_DECLINED,2016-11,2,30500.0
+Limit raise,"Other, see explanation",CUSTOMER_CANCELLED,2016-01,8,16400.0
+Limit raise,"Other, see explanation",CUSTOMER_CANCELLED,2016-02,10,12500.0
+Limit raise,"Other, see explanation",CUSTOMER_CANCELLED,2016-03,10,10000.0
+Limit raise,"Other, see explanation",CUSTOMER_CANCELLED,2016-04,3,20000.0
+Limit raise,"Other, see explanation",CUSTOMER_CANCELLED,2016-05,13,12500.0
+Limit raise,"Other, see explanation",CUSTOMER_CANCELLED,2016-06,11,15000.0
+Limit raise,"Other, see explanation",CUSTOMER_CANCELLED,2016-07,6,28000.0
+Limit raise,"Other, see explanation",CUSTOMER_CANCELLED,2016-08,10,15000.0
+Limit raise,"Other, see explanation",CUSTOMER_CANCELLED,2016-09,12,20000.0
+Limit raise,"Other, see explanation",CUSTOMER_CANCELLED,2016-10,7,20000.0
+Limit raise,"Other, see explanation",CUSTOMER_CANCELLED,2016-11,6,46000.0
+Limit raise,"Other, see explanation",CUSTOMER_CANCELLED,2016-12,6,18500.0
+Limit raise,"Other, see explanation",POSITIVE_OUTCOME,2016-01,23,20000.0
+Limit raise,"Other, see explanation",POSITIVE_OUTCOME,2016-02,12,21500.0
+Limit raise,"Other, see explanation",POSITIVE_OUTCOME,2016-03,25,20000.0
+Limit raise,"Other, see explanation",POSITIVE_OUTCOME,2016-04,20,19500.0
+Limit raise,"Other, see explanation",POSITIVE_OUTCOME,2016-05,21,12500.0
+Limit raise,"Other, see explanation",POSITIVE_OUTCOME,2016-06,19,15000.0
+Limit raise,"Other, see explanation",POSITIVE_OUTCOME,2016-07,25,19000.0
+Limit raise,"Other, see explanation",POSITIVE_OUTCOME,2016-08,33,17000.0
+Limit raise,"Other, see explanation",POSITIVE_OUTCOME,2016-09,26,17500.0
+Limit raise,"Other, see explanation",POSITIVE_OUTCOME,2016-10,21,15000.0
+Limit raise,"Other, see explanation",POSITIVE_OUTCOME,2016-11,22,25000.0
+Limit raise,"Other, see explanation",POSITIVE_OUTCOME,2016-12,15,30000.0
+Limit raise,Remaining debt home,BANK_DECLINED,2016-06,1,50000.0
+Limit raise,Remaining debt home,BANK_DECLINED,2016-10,1,0.0
+Limit raise,Remaining debt home,CUSTOMER_CANCELLED,2016-01,1,10000.0
+Limit raise,Remaining debt home,CUSTOMER_CANCELLED,2016-02,2,22500.0
+Limit raise,Remaining debt home,CUSTOMER_CANCELLED,2016-04,1,49000.0
+Limit raise,Remaining debt home,POSITIVE_OUTCOME,2016-01,2,15000.0
+Limit raise,Remaining debt home,POSITIVE_OUTCOME,2016-02,3,30000.0
+Limit raise,Remaining debt home,POSITIVE_OUTCOME,2016-03,1,25000.0
+Limit raise,Remaining debt home,POSITIVE_OUTCOME,2016-04,2,30000.0
+Limit raise,Remaining debt home,POSITIVE_OUTCOME,2016-05,3,10000.0
+Limit raise,Remaining debt home,POSITIVE_OUTCOME,2016-08,1,30000.0
+Limit raise,Remaining debt home,POSITIVE_OUTCOME,2016-10,1,25000.0
+Limit raise,Tax payments,BANK_DECLINED,2016-01,2,28250.0
+Limit raise,Tax payments,BANK_DECLINED,2016-06,1,14000.0
+Limit raise,Tax payments,CUSTOMER_CANCELLED,2016-01,1,10000.0
+Limit raise,Tax payments,CUSTOMER_CANCELLED,2016-02,1,7000.0
+Limit raise,Tax payments,CUSTOMER_CANCELLED,2016-03,1,27500.0
+Limit raise,Tax payments,CUSTOMER_CANCELLED,2016-04,1,17000.0
+Limit raise,Tax payments,CUSTOMER_CANCELLED,2016-10,2,15000.0
+Limit raise,Tax payments,CUSTOMER_CANCELLED,2016-11,1,14000.0
+Limit raise,Tax payments,POSITIVE_OUTCOME,2016-01,1,17000.0
+Limit raise,Tax payments,POSITIVE_OUTCOME,2016-02,1,50000.0
+Limit raise,Tax payments,POSITIVE_OUTCOME,2016-03,3,12500.0
+Limit raise,Tax payments,POSITIVE_OUTCOME,2016-04,2,7500.0
+Limit raise,Tax payments,POSITIVE_OUTCOME,2016-06,2,22500.0
+Limit raise,Tax payments,POSITIVE_OUTCOME,2016-07,2,12000.0
+Limit raise,Tax payments,POSITIVE_OUTCOME,2016-08,2,17950.0
+Limit raise,Tax payments,POSITIVE_OUTCOME,2016-09,1,8000.0
+Limit raise,Tax payments,POSITIVE_OUTCOME,2016-10,1,15000.0
+Limit raise,Tax payments,POSITIVE_OUTCOME,2016-11,1,33000.0
+Limit raise,Unknown,BANK_DECLINED,2016-01,2,0.0
+Limit raise,Unknown,BANK_DECLINED,2016-02,1,0.0
+Limit raise,Unknown,BANK_DECLINED,2016-03,2,0.0
+Limit raise,Unknown,BANK_DECLINED,2016-04,5,0.0
+Limit raise,Unknown,BANK_DECLINED,2016-05,5,0.0
+Limit raise,Unknown,BANK_DECLINED,2016-06,9,0.0
+Limit raise,Unknown,BANK_DECLINED,2016-07,3,0.0
+Limit raise,Unknown,BANK_DECLINED,2016-08,1,31200.0
+Limit raise,Unknown,BANK_DECLINED,2016-09,1,0.0
+Limit raise,Unknown,BANK_DECLINED,2016-10,2,7500.0
+Limit raise,Unknown,BANK_DECLINED,2016-11,2,6750.0
+Limit raise,Unknown,BANK_DECLINED,2016-12,2,22500.0
+Limit raise,Unknown,CUSTOMER_CANCELLED,2016-01,5,0.0
+Limit raise,Unknown,CUSTOMER_CANCELLED,2016-02,9,0.0
+Limit raise,Unknown,CUSTOMER_CANCELLED,2016-03,8,0.0
+Limit raise,Unknown,CUSTOMER_CANCELLED,2016-04,8,3750.0
+Limit raise,Unknown,CUSTOMER_CANCELLED,2016-05,6,0.0
+Limit raise,Unknown,CUSTOMER_CANCELLED,2016-06,9,0.0
+Limit raise,Unknown,CUSTOMER_CANCELLED,2016-07,9,0.0
+Limit raise,Unknown,CUSTOMER_CANCELLED,2016-08,8,0.0
+Limit raise,Unknown,CUSTOMER_CANCELLED,2016-09,10,0.0
+Limit raise,Unknown,CUSTOMER_CANCELLED,2016-10,8,0.0
+Limit raise,Unknown,CUSTOMER_CANCELLED,2016-11,4,6000.0
+Limit raise,Unknown,CUSTOMER_CANCELLED,2016-12,3,0.0
+Limit raise,Unknown,POSITIVE_OUTCOME,2016-01,33,0.0
+Limit raise,Unknown,POSITIVE_OUTCOME,2016-02,21,0.0
+Limit raise,Unknown,POSITIVE_OUTCOME,2016-03,40,0.0
+Limit raise,Unknown,POSITIVE_OUTCOME,2016-04,35,0.0
+Limit raise,Unknown,POSITIVE_OUTCOME,2016-05,27,0.0
+Limit raise,Unknown,POSITIVE_OUTCOME,2016-06,31,0.0
+Limit raise,Unknown,POSITIVE_OUTCOME,2016-07,50,0.0
+Limit raise,Unknown,POSITIVE_OUTCOME,2016-08,21,0.0
+Limit raise,Unknown,POSITIVE_OUTCOME,2016-09,30,0.0
+Limit raise,Unknown,POSITIVE_OUTCOME,2016-10,36,0.0
+Limit raise,Unknown,POSITIVE_OUTCOME,2016-11,24,0.0
+Limit raise,Unknown,POSITIVE_OUTCOME,2016-12,30,0.0
+New credit,Boat,BANK_DECLINED,2016-01,1,15000.0
+New credit,Boat,BANK_DECLINED,2016-03,1,42775.0
+New credit,Boat,BANK_DECLINED,2016-05,2,10000.0
+New credit,Boat,BANK_DECLINED,2016-07,1,22500.0
+New credit,Boat,BANK_DECLINED,2016-08,1,5000.0
+New credit,Boat,BANK_DECLINED,2016-09,2,42500.0
+New credit,Boat,BANK_DECLINED,2016-10,3,42000.0
+New credit,Boat,CUSTOMER_CANCELLED,2016-01,2,25000.0
+New credit,Boat,CUSTOMER_CANCELLED,2016-02,4,25000.0
+New credit,Boat,CUSTOMER_CANCELLED,2016-03,6,25500.0
+New credit,Boat,CUSTOMER_CANCELLED,2016-04,10,15000.0
+New credit,Boat,CUSTOMER_CANCELLED,2016-05,4,27750.0
+New credit,Boat,CUSTOMER_CANCELLED,2016-06,6,15000.0
+New credit,Boat,CUSTOMER_CANCELLED,2016-07,11,17750.0
+New credit,Boat,CUSTOMER_CANCELLED,2016-08,13,15000.0
+New credit,Boat,CUSTOMER_CANCELLED,2016-09,7,15000.0
+New credit,Boat,CUSTOMER_CANCELLED,2016-10,5,13000.0
+New credit,Boat,CUSTOMER_CANCELLED,2016-11,1,19000.0
+New credit,Boat,CUSTOMER_CANCELLED,2016-12,1,10000.0
+New credit,Boat,POSITIVE_OUTCOME,2016-01,5,45000.0
+New credit,Boat,POSITIVE_OUTCOME,2016-02,6,8750.0
+New credit,Boat,POSITIVE_OUTCOME,2016-03,7,10000.0
+New credit,Boat,POSITIVE_OUTCOME,2016-04,4,12250.0
+New credit,Boat,POSITIVE_OUTCOME,2016-05,5,10000.0
+New credit,Boat,POSITIVE_OUTCOME,2016-06,12,30000.0
+New credit,Boat,POSITIVE_OUTCOME,2016-07,12,15000.0
+New credit,Boat,POSITIVE_OUTCOME,2016-08,7,20000.0
+New credit,Boat,POSITIVE_OUTCOME,2016-09,22,20000.0
+New credit,Boat,POSITIVE_OUTCOME,2016-10,3,10000.0
+New credit,Boat,POSITIVE_OUTCOME,2016-11,10,22500.0
+New credit,Boat,POSITIVE_OUTCOME,2016-12,6,17000.0
+New credit,Business goal,BANK_DECLINED,2016-03,2,22500.0
+New credit,Business goal,BANK_DECLINED,2016-04,3,10000.0
+New credit,Business goal,BANK_DECLINED,2016-05,1,10000.0
+New credit,Business goal,BANK_DECLINED,2016-12,1,50000.0
+New credit,Business goal,CUSTOMER_CANCELLED,2016-01,1,50000.0
+New credit,Business goal,CUSTOMER_CANCELLED,2016-03,2,17500.0
+New credit,Business goal,CUSTOMER_CANCELLED,2016-04,3,10000.0
+New credit,Business goal,CUSTOMER_CANCELLED,2016-05,1,10000.0
+New credit,Business goal,CUSTOMER_CANCELLED,2016-06,2,8500.0
+New credit,Business goal,CUSTOMER_CANCELLED,2016-10,2,40750.0
+New credit,Business goal,POSITIVE_OUTCOME,2016-01,1,18500.0
+New credit,Business goal,POSITIVE_OUTCOME,2016-03,1,17000.0
+New credit,Business goal,POSITIVE_OUTCOME,2016-04,2,15000.0
+New credit,Business goal,POSITIVE_OUTCOME,2016-05,1,25000.0
+New credit,Business goal,POSITIVE_OUTCOME,2016-06,1,20000.0
+New credit,Business goal,POSITIVE_OUTCOME,2016-07,1,15000.0
+New credit,Car,BANK_DECLINED,2016-01,65,10000.0
+New credit,Car,BANK_DECLINED,2016-02,103,8700.0
+New credit,Car,BANK_DECLINED,2016-03,104,10000.0
+New credit,Car,BANK_DECLINED,2016-04,85,8000.0
+New credit,Car,BANK_DECLINED,2016-05,75,9000.0
+New credit,Car,BANK_DECLINED,2016-06,87,8000.0
+New credit,Car,BANK_DECLINED,2016-07,94,10000.0
+New credit,Car,BANK_DECLINED,2016-08,76,8250.0
+New credit,Car,BANK_DECLINED,2016-09,93,9500.0
+New credit,Car,BANK_DECLINED,2016-10,93,10000.0
+New credit,Car,BANK_DECLINED,2016-11,111,10000.0
+New credit,Car,BANK_DECLINED,2016-12,99,8250.0
+New credit,Car,CUSTOMER_CANCELLED,2016-01,220,9000.0
+New credit,Car,CUSTOMER_CANCELLED,2016-02,263,10000.0
+New credit,Car,CUSTOMER_CANCELLED,2016-03,294,10000.0
+New credit,Car,CUSTOMER_CANCELLED,2016-04,240,10000.0
+New credit,Car,CUSTOMER_CANCELLED,2016-05,219,9450.0
+New credit,Car,CUSTOMER_CANCELLED,2016-06,284,10000.0
+New credit,Car,CUSTOMER_CANCELLED,2016-07,281,10000.0
+New credit,Car,CUSTOMER_CANCELLED,2016-08,345,10000.0
+New credit,Car,CUSTOMER_CANCELLED,2016-09,309,10000.0
+New credit,Car,CUSTOMER_CANCELLED,2016-10,296,10000.0
+New credit,Car,CUSTOMER_CANCELLED,2016-11,256,10000.0
+New credit,Car,CUSTOMER_CANCELLED,2016-12,216,10000.0
+New credit,Car,POSITIVE_OUTCOME,2016-01,335,10000.0
+New credit,Car,POSITIVE_OUTCOME,2016-02,365,10000.0
+New credit,Car,POSITIVE_OUTCOME,2016-03,356,10000.0
+New credit,Car,POSITIVE_OUTCOME,2016-04,286,10000.0
+New credit,Car,POSITIVE_OUTCOME,2016-05,288,10000.0
+New credit,Car,POSITIVE_OUTCOME,2016-06,398,12000.0
+New credit,Car,POSITIVE_OUTCOME,2016-07,378,12250.0
+New credit,Car,POSITIVE_OUTCOME,2016-08,363,12000.0
+New credit,Car,POSITIVE_OUTCOME,2016-09,333,11500.0
+New credit,Car,POSITIVE_OUTCOME,2016-10,400,12550.0
+New credit,Car,POSITIVE_OUTCOME,2016-11,331,12500.0
+New credit,Car,POSITIVE_OUTCOME,2016-12,303,12000.0
+New credit,Car,UNCLASSIFIED,2016-12,20,10000.0
+New credit,Caravan / Camper,BANK_DECLINED,2016-03,2,15000.0
+New credit,Caravan / Camper,BANK_DECLINED,2016-05,4,7500.0
+New credit,Caravan / Camper,BANK_DECLINED,2016-07,3,6500.0
+New credit,Caravan / Camper,BANK_DECLINED,2016-09,4,21250.0
+New credit,Caravan / Camper,BANK_DECLINED,2016-10,2,28750.0
+New credit,Caravan / Camper,BANK_DECLINED,2016-11,2,22500.0
+New credit,Caravan / Camper,BANK_DECLINED,2016-12,1,6000.0
+New credit,Caravan / Camper,CUSTOMER_CANCELLED,2016-01,7,20000.0
+New credit,Caravan / Camper,CUSTOMER_CANCELLED,2016-02,9,15000.0
+New credit,Caravan / Camper,CUSTOMER_CANCELLED,2016-03,6,6500.0
+New credit,Caravan / Camper,CUSTOMER_CANCELLED,2016-04,9,15000.0
+New credit,Caravan / Camper,CUSTOMER_CANCELLED,2016-05,12,23500.0
+New credit,Caravan / Camper,CUSTOMER_CANCELLED,2016-06,12,13750.0
+New credit,Caravan / Camper,CUSTOMER_CANCELLED,2016-07,12,15000.0
+New credit,Caravan / Camper,CUSTOMER_CANCELLED,2016-08,14,22500.0
+New credit,Caravan / Camper,CUSTOMER_CANCELLED,2016-09,16,20000.0
+New credit,Caravan / Camper,CUSTOMER_CANCELLED,2016-10,15,20000.0
+New credit,Caravan / Camper,CUSTOMER_CANCELLED,2016-11,9,20000.0
+New credit,Caravan / Camper,CUSTOMER_CANCELLED,2016-12,6,27500.0
+New credit,Caravan / Camper,POSITIVE_OUTCOME,2016-01,11,15000.0
+New credit,Caravan / Camper,POSITIVE_OUTCOME,2016-02,9,15000.0
+New credit,Caravan / Camper,POSITIVE_OUTCOME,2016-03,8,9000.0
+New credit,Caravan / Camper,POSITIVE_OUTCOME,2016-04,13,14000.0
+New credit,Caravan / Camper,POSITIVE_OUTCOME,2016-05,10,15000.0
+New credit,Caravan / Camper,POSITIVE_OUTCOME,2016-06,23,15000.0
+New credit,Caravan / Camper,POSITIVE_OUTCOME,2016-07,20,15000.0
+New credit,Caravan / Camper,POSITIVE_OUTCOME,2016-08,37,15000.0
+New credit,Caravan / Camper,POSITIVE_OUTCOME,2016-09,20,16750.0
+New credit,Caravan / Camper,POSITIVE_OUTCOME,2016-10,9,20000.0
+New credit,Caravan / Camper,POSITIVE_OUTCOME,2016-11,11,18000.0
+New credit,Caravan / Camper,POSITIVE_OUTCOME,2016-12,6,23000.0
+New credit,Debt restructuring,CUSTOMER_CANCELLED,2016-08,1,14000.0
+New credit,Debt restructuring,CUSTOMER_CANCELLED,2016-11,1,24000.0
+New credit,Existing loan takeover,BANK_DECLINED,2016-01,51,15000.0
+New credit,Existing loan takeover,BANK_DECLINED,2016-02,61,15000.0
+New credit,Existing loan takeover,BANK_DECLINED,2016-03,40,15000.0
+New credit,Existing loan takeover,BANK_DECLINED,2016-04,40,15000.0
+New credit,Existing loan takeover,BANK_DECLINED,2016-05,50,25000.0
+New credit,Existing loan takeover,BANK_DECLINED,2016-06,56,18000.0
+New credit,Existing loan takeover,BANK_DECLINED,2016-07,73,18600.0
+New credit,Existing loan takeover,BANK_DECLINED,2016-08,68,15000.0
+New credit,Existing loan takeover,BANK_DECLINED,2016-09,69,15000.0
+New credit,Existing loan takeover,BANK_DECLINED,2016-10,100,20250.0
+New credit,Existing loan takeover,BANK_DECLINED,2016-11,77,20000.0
+New credit,Existing loan takeover,BANK_DECLINED,2016-12,79,15000.0
+New credit,Existing loan takeover,CUSTOMER_CANCELLED,2016-01,141,15000.0
+New credit,Existing loan takeover,CUSTOMER_CANCELLED,2016-02,127,15000.0
+New credit,Existing loan takeover,CUSTOMER_CANCELLED,2016-03,125,15000.0
+New credit,Existing loan takeover,CUSTOMER_CANCELLED,2016-04,113,15000.0
+New credit,Existing loan takeover,CUSTOMER_CANCELLED,2016-05,108,14500.0
+New credit,Existing loan takeover,CUSTOMER_CANCELLED,2016-06,166,18000.0
+New credit,Existing loan takeover,CUSTOMER_CANCELLED,2016-07,139,17500.0
+New credit,Existing loan takeover,CUSTOMER_CANCELLED,2016-08,153,15000.0
+New credit,Existing loan takeover,CUSTOMER_CANCELLED,2016-09,171,18000.0
+New credit,Existing loan takeover,CUSTOMER_CANCELLED,2016-10,164,19600.0
+New credit,Existing loan takeover,CUSTOMER_CANCELLED,2016-11,144,16625.0
+New credit,Existing loan takeover,CUSTOMER_CANCELLED,2016-12,108,18000.0
+New credit,Existing loan takeover,POSITIVE_OUTCOME,2016-01,180,20000.0
+New credit,Existing loan takeover,POSITIVE_OUTCOME,2016-02,211,15000.0
+New credit,Existing loan takeover,POSITIVE_OUTCOME,2016-03,182,16250.0
+New credit,Existing loan takeover,POSITIVE_OUTCOME,2016-04,149,15000.0
+New credit,Existing loan takeover,POSITIVE_OUTCOME,2016-05,164,15300.0
+New credit,Existing loan takeover,POSITIVE_OUTCOME,2016-06,297,19000.0
+New credit,Existing loan takeover,POSITIVE_OUTCOME,2016-07,280,18625.0
+New credit,Existing loan takeover,POSITIVE_OUTCOME,2016-08,320,18550.0
+New credit,Existing loan takeover,POSITIVE_OUTCOME,2016-09,318,17000.0
+New credit,Existing loan takeover,POSITIVE_OUTCOME,2016-10,312,19000.0
+New credit,Existing loan takeover,POSITIVE_OUTCOME,2016-11,271,21000.0
+New credit,Existing loan takeover,POSITIVE_OUTCOME,2016-12,211,20000.0
+New credit,Existing loan takeover,UNCLASSIFIED,2016-10,1,6300.0
+New credit,Existing loan takeover,UNCLASSIFIED,2016-11,3,17250.0
+New credit,Existing loan takeover,UNCLASSIFIED,2016-12,22,22875.0
+New credit,Extra spending limit,BANK_DECLINED,2016-01,2,18500.0
+New credit,Extra spending limit,BANK_DECLINED,2016-02,1,5000.0
+New credit,Extra spending limit,BANK_DECLINED,2016-03,8,5000.0
+New credit,Extra spending limit,BANK_DECLINED,2016-04,3,10000.0
+New credit,Extra spending limit,BANK_DECLINED,2016-05,3,10000.0
+New credit,Extra spending limit,BANK_DECLINED,2016-06,9,10500.0
+New credit,Extra spending limit,BANK_DECLINED,2016-07,10,5000.0
+New credit,Extra spending limit,BANK_DECLINED,2016-08,6,10000.0
+New credit,Extra spending limit,BANK_DECLINED,2016-09,11,7500.0
+New credit,Extra spending limit,BANK_DECLINED,2016-10,13,5000.0
+New credit,Extra spending limit,BANK_DECLINED,2016-11,9,5000.0
+New credit,Extra spending limit,BANK_DECLINED,2016-12,11,5000.0
+New credit,Extra spending limit,CUSTOMER_CANCELLED,2016-01,7,5000.0
+New credit,Extra spending limit,CUSTOMER_CANCELLED,2016-02,7,5000.0
+New credit,Extra spending limit,CUSTOMER_CANCELLED,2016-03,20,5375.0
+New credit,Extra spending limit,CUSTOMER_CANCELLED,2016-04,10,6625.0
+New credit,Extra spending limit,CUSTOMER_CANCELLED,2016-05,5,10000.0
+New credit,Extra spending limit,CUSTOMER_CANCELLED,2016-06,12,11250.0
+New credit,Extra spending limit,CUSTOMER_CANCELLED,2016-07,12,6250.0
+New credit,Extra spending limit,CUSTOMER_CANCELLED,2016-08,17,5000.0
+New credit,Extra spending limit,CUSTOMER_CANCELLED,2016-09,20,5000.0
+New credit,Extra spending limit,CUSTOMER_CANCELLED,2016-10,16,6000.0
+New credit,Extra spending limit,CUSTOMER_CANCELLED,2016-11,21,7000.0
+New credit,Extra spending limit,CUSTOMER_CANCELLED,2016-12,12,7500.0
+New credit,Extra spending limit,POSITIVE_OUTCOME,2016-01,14,13500.0
+New credit,Extra spending limit,POSITIVE_OUTCOME,2016-02,15,10000.0
+New credit,Extra spending limit,POSITIVE_OUTCOME,2016-03,14,5000.0
+New credit,Extra spending limit,POSITIVE_OUTCOME,2016-04,6,12000.0
+New credit,Extra spending limit,POSITIVE_OUTCOME,2016-05,14,8750.0
+New credit,Extra spending limit,POSITIVE_OUTCOME,2016-06,20,7500.0
+New credit,Extra spending limit,POSITIVE_OUTCOME,2016-07,14,6875.0
+New credit,Extra spending limit,POSITIVE_OUTCOME,2016-08,32,10000.0
+New credit,Extra spending limit,POSITIVE_OUTCOME,2016-09,31,7000.0
+New credit,Extra spending limit,POSITIVE_OUTCOME,2016-10,9,7500.0
+New credit,Extra spending limit,POSITIVE_OUTCOME,2016-11,23,12000.0
+New credit,Extra spending limit,POSITIVE_OUTCOME,2016-12,18,11250.0
+New credit,Extra spending limit,UNCLASSIFIED,2016-12,2,7500.0
+New credit,Home improvement,BANK_DECLINED,2016-01,53,10000.0
+New credit,Home improvement,BANK_DECLINED,2016-02,59,15000.0
+New credit,Home improvement,BANK_DECLINED,2016-03,35,15000.0
+New credit,Home improvement,BANK_DECLINED,2016-04,59,11000.0
+New credit,Home improvement,BANK_DECLINED,2016-05,48,10000.0
+New credit,Home improvement,BANK_DECLINED,2016-06,65,10000.0
+New credit,Home improvement,BANK_DECLINED,2016-07,80,14500.0
+New credit,Home improvement,BANK_DECLINED,2016-08,73,12500.0
+New credit,Home improvement,BANK_DECLINED,2016-09,80,12000.0
+New credit,Home improvement,BANK_DECLINED,2016-10,97,10000.0
+New credit,Home improvement,BANK_DECLINED,2016-11,60,15000.0
+New credit,Home improvement,BANK_DECLINED,2016-12,63,15000.0
+New credit,Home improvement,CUSTOMER_CANCELLED,2016-01,157,15000.0
+New credit,Home improvement,CUSTOMER_CANCELLED,2016-02,167,10000.0
+New credit,Home improvement,CUSTOMER_CANCELLED,2016-03,158,15000.0
+New credit,Home improvement,CUSTOMER_CANCELLED,2016-04,154,15000.0
+New credit,Home improvement,CUSTOMER_CANCELLED,2016-05,95,15000.0
+New credit,Home improvement,CUSTOMER_CANCELLED,2016-06,160,15000.0
+New credit,Home improvement,CUSTOMER_CANCELLED,2016-07,191,15000.0
+New credit,Home improvement,CUSTOMER_CANCELLED,2016-08,217,15000.0
+New credit,Home improvement,CUSTOMER_CANCELLED,2016-09,227,15000.0
+New credit,Home improvement,CUSTOMER_CANCELLED,2016-10,230,15000.0
+New credit,Home improvement,CUSTOMER_CANCELLED,2016-11,172,15000.0
+New credit,Home improvement,CUSTOMER_CANCELLED,2016-12,197,15000.0
+New credit,Home improvement,POSITIVE_OUTCOME,2016-01,222,12250.0
+New credit,Home improvement,POSITIVE_OUTCOME,2016-02,268,15000.0
+New credit,Home improvement,POSITIVE_OUTCOME,2016-03,254,10750.0
+New credit,Home improvement,POSITIVE_OUTCOME,2016-04,271,10000.0
+New credit,Home improvement,POSITIVE_OUTCOME,2016-05,234,12000.0
+New credit,Home improvement,POSITIVE_OUTCOME,2016-06,333,15000.0
+New credit,Home improvement,POSITIVE_OUTCOME,2016-07,337,15000.0
+New credit,Home improvement,POSITIVE_OUTCOME,2016-08,386,15000.0
+New credit,Home improvement,POSITIVE_OUTCOME,2016-09,395,15000.0
+New credit,Home improvement,POSITIVE_OUTCOME,2016-10,396,15000.0
+New credit,Home improvement,POSITIVE_OUTCOME,2016-11,327,15000.0
+New credit,Home improvement,POSITIVE_OUTCOME,2016-12,293,15000.0
+New credit,Home improvement,UNCLASSIFIED,2016-11,1,75000.0
+New credit,Home improvement,UNCLASSIFIED,2016-12,22,19000.0
+New credit,Motorcycle,BANK_DECLINED,2016-01,2,8150.0
+New credit,Motorcycle,BANK_DECLINED,2016-02,1,11000.0
+New credit,Motorcycle,BANK_DECLINED,2016-03,5,6000.0
+New credit,Motorcycle,BANK_DECLINED,2016-04,4,8250.0
+New credit,Motorcycle,BANK_DECLINED,2016-05,2,7500.0
+New credit,Motorcycle,BANK_DECLINED,2016-06,4,8100.0
+New credit,Motorcycle,BANK_DECLINED,2016-07,4,6250.0
+New credit,Motorcycle,BANK_DECLINED,2016-08,4,6000.0
+New credit,Motorcycle,BANK_DECLINED,2016-09,3,5000.0
+New credit,Motorcycle,BANK_DECLINED,2016-11,3,10400.0
+New credit,Motorcycle,CUSTOMER_CANCELLED,2016-01,6,7375.0
+New credit,Motorcycle,CUSTOMER_CANCELLED,2016-02,8,5500.0
+New credit,Motorcycle,CUSTOMER_CANCELLED,2016-03,10,7450.0
+New credit,Motorcycle,CUSTOMER_CANCELLED,2016-04,14,6000.0
+New credit,Motorcycle,CUSTOMER_CANCELLED,2016-05,9,8000.0
+New credit,Motorcycle,CUSTOMER_CANCELLED,2016-06,8,8250.0
+New credit,Motorcycle,CUSTOMER_CANCELLED,2016-07,9,5000.0
+New credit,Motorcycle,CUSTOMER_CANCELLED,2016-08,8,5500.0
+New credit,Motorcycle,CUSTOMER_CANCELLED,2016-09,11,7000.0
+New credit,Motorcycle,CUSTOMER_CANCELLED,2016-10,4,5500.0
+New credit,Motorcycle,CUSTOMER_CANCELLED,2016-11,6,5500.0
+New credit,Motorcycle,CUSTOMER_CANCELLED,2016-12,5,5000.0
+New credit,Motorcycle,POSITIVE_OUTCOME,2016-01,2,5000.0
+New credit,Motorcycle,POSITIVE_OUTCOME,2016-02,6,7000.0
+New credit,Motorcycle,POSITIVE_OUTCOME,2016-03,15,8000.0
+New credit,Motorcycle,POSITIVE_OUTCOME,2016-04,11,8000.0
+New credit,Motorcycle,POSITIVE_OUTCOME,2016-05,15,6500.0
+New credit,Motorcycle,POSITIVE_OUTCOME,2016-06,14,5625.0
+New credit,Motorcycle,POSITIVE_OUTCOME,2016-07,11,8250.0
+New credit,Motorcycle,POSITIVE_OUTCOME,2016-08,13,7500.0
+New credit,Motorcycle,POSITIVE_OUTCOME,2016-09,11,11000.0
+New credit,Motorcycle,POSITIVE_OUTCOME,2016-10,7,8000.0
+New credit,Motorcycle,POSITIVE_OUTCOME,2016-11,9,10000.0
+New credit,Motorcycle,POSITIVE_OUTCOME,2016-12,6,9000.0
+New credit,Not speficied,BANK_DECLINED,2016-01,5,15700.0
+New credit,Not speficied,BANK_DECLINED,2016-02,9,10000.0
+New credit,Not speficied,BANK_DECLINED,2016-03,9,5000.0
+New credit,Not speficied,BANK_DECLINED,2016-04,7,20000.0
+New credit,Not speficied,BANK_DECLINED,2016-05,10,7500.0
+New credit,Not speficied,BANK_DECLINED,2016-06,20,11000.0
+New credit,Not speficied,BANK_DECLINED,2016-07,32,9567.5
+New credit,Not speficied,BANK_DECLINED,2016-08,15,9500.0
+New credit,Not speficied,BANK_DECLINED,2016-09,11,7000.0
+New credit,Not speficied,BANK_DECLINED,2016-10,7,12000.0
+New credit,Not speficied,BANK_DECLINED,2016-11,11,22500.0
+New credit,Not speficied,BANK_DECLINED,2016-12,7,20000.0
+New credit,Not speficied,CUSTOMER_CANCELLED,2016-01,28,11487.0
+New credit,Not speficied,CUSTOMER_CANCELLED,2016-02,21,16500.0
+New credit,Not speficied,CUSTOMER_CANCELLED,2016-03,29,11588.0
+New credit,Not speficied,CUSTOMER_CANCELLED,2016-04,22,13250.0
+New credit,Not speficied,CUSTOMER_CANCELLED,2016-05,25,15000.0
+New credit,Not speficied,CUSTOMER_CANCELLED,2016-06,73,7000.0
+New credit,Not speficied,CUSTOMER_CANCELLED,2016-07,112,7000.0
+New credit,Not speficied,CUSTOMER_CANCELLED,2016-08,28,14000.0
+New credit,Not speficied,CUSTOMER_CANCELLED,2016-09,38,15000.0
+New credit,Not speficied,CUSTOMER_CANCELLED,2016-10,28,16500.0
+New credit,Not speficied,CUSTOMER_CANCELLED,2016-11,40,25000.0
+New credit,Not speficied,CUSTOMER_CANCELLED,2016-12,21,10000.0
+New credit,Not speficied,POSITIVE_OUTCOME,2016-01,26,15000.0
+New credit,Not speficied,POSITIVE_OUTCOME,2016-02,28,13500.0
+New credit,Not speficied,POSITIVE_OUTCOME,2016-03,38,15000.0
+New credit,Not speficied,POSITIVE_OUTCOME,2016-04,20,10000.0
+New credit,Not speficied,POSITIVE_OUTCOME,2016-05,19,15000.0
+New credit,Not speficied,POSITIVE_OUTCOME,2016-06,47,15000.0
+New credit,Not speficied,POSITIVE_OUTCOME,2016-07,62,10000.0
+New credit,Not speficied,POSITIVE_OUTCOME,2016-08,35,15000.0
+New credit,Not speficied,POSITIVE_OUTCOME,2016-09,33,15000.0
+New credit,Not speficied,POSITIVE_OUTCOME,2016-10,38,18000.0
+New credit,Not speficied,POSITIVE_OUTCOME,2016-11,44,15000.0
+New credit,Not speficied,POSITIVE_OUTCOME,2016-12,27,15000.0
+New credit,Not speficied,UNCLASSIFIED,2016-11,1,7000.0
+New credit,Not speficied,UNCLASSIFIED,2016-12,6,35000.0
+New credit,"Other, see explanation",BANK_DECLINED,2016-01,23,15000.0
+New credit,"Other, see explanation",BANK_DECLINED,2016-02,28,14500.0
+New credit,"Other, see explanation",BANK_DECLINED,2016-03,28,10000.0
+New credit,"Other, see explanation",BANK_DECLINED,2016-04,20,10000.0
+New credit,"Other, see explanation",BANK_DECLINED,2016-05,36,15000.0
+New credit,"Other, see explanation",BANK_DECLINED,2016-06,23,12000.0
+New credit,"Other, see explanation",BANK_DECLINED,2016-07,34,12000.0
+New credit,"Other, see explanation",BANK_DECLINED,2016-08,48,10000.0
+New credit,"Other, see explanation",BANK_DECLINED,2016-09,35,10000.0
+New credit,"Other, see explanation",BANK_DECLINED,2016-10,35,10000.0
+New credit,"Other, see explanation",BANK_DECLINED,2016-11,40,13750.0
+New credit,"Other, see explanation",BANK_DECLINED,2016-12,29,10000.0
+New credit,"Other, see explanation",CUSTOMER_CANCELLED,2016-01,59,10000.0
+New credit,"Other, see explanation",CUSTOMER_CANCELLED,2016-02,68,10000.0
+New credit,"Other, see explanation",CUSTOMER_CANCELLED,2016-03,72,10000.0
+New credit,"Other, see explanation",CUSTOMER_CANCELLED,2016-04,53,10000.0
+New credit,"Other, see explanation",CUSTOMER_CANCELLED,2016-05,63,12000.0
+New credit,"Other, see explanation",CUSTOMER_CANCELLED,2016-06,87,15000.0
+New credit,"Other, see explanation",CUSTOMER_CANCELLED,2016-07,100,14500.0
+New credit,"Other, see explanation",CUSTOMER_CANCELLED,2016-08,91,15000.0
+New credit,"Other, see explanation",CUSTOMER_CANCELLED,2016-09,102,15000.0
+New credit,"Other, see explanation",CUSTOMER_CANCELLED,2016-10,90,10000.0
+New credit,"Other, see explanation",CUSTOMER_CANCELLED,2016-11,90,17000.0
+New credit,"Other, see explanation",CUSTOMER_CANCELLED,2016-12,83,10250.0
+New credit,"Other, see explanation",POSITIVE_OUTCOME,2016-01,79,10250.0
+New credit,"Other, see explanation",POSITIVE_OUTCOME,2016-02,82,10000.0
+New credit,"Other, see explanation",POSITIVE_OUTCOME,2016-03,88,10000.0
+New credit,"Other, see explanation",POSITIVE_OUTCOME,2016-04,83,11000.0
+New credit,"Other, see explanation",POSITIVE_OUTCOME,2016-05,80,12750.0
+New credit,"Other, see explanation",POSITIVE_OUTCOME,2016-06,124,15700.0
+New credit,"Other, see explanation",POSITIVE_OUTCOME,2016-07,119,15000.0
+New credit,"Other, see explanation",POSITIVE_OUTCOME,2016-08,136,15000.0
+New credit,"Other, see explanation",POSITIVE_OUTCOME,2016-09,141,15000.0
+New credit,"Other, see explanation",POSITIVE_OUTCOME,2016-10,109,15000.0
+New credit,"Other, see explanation",POSITIVE_OUTCOME,2016-11,127,15000.0
+New credit,"Other, see explanation",POSITIVE_OUTCOME,2016-12,80,15000.0
+New credit,"Other, see explanation",UNCLASSIFIED,2016-11,2,15000.0
+New credit,"Other, see explanation",UNCLASSIFIED,2016-12,7,67500.0
+New credit,Remaining debt home,BANK_DECLINED,2016-01,2,13000.0
+New credit,Remaining debt home,BANK_DECLINED,2016-02,2,17500.0
+New credit,Remaining debt home,BANK_DECLINED,2016-03,2,25000.0
+New credit,Remaining debt home,BANK_DECLINED,2016-04,1,20000.0
+New credit,Remaining debt home,BANK_DECLINED,2016-05,4,19000.0
+New credit,Remaining debt home,BANK_DECLINED,2016-06,10,22250.0
+New credit,Remaining debt home,BANK_DECLINED,2016-07,2,30000.0
+New credit,Remaining debt home,BANK_DECLINED,2016-08,4,37500.0
+New credit,Remaining debt home,BANK_DECLINED,2016-09,6,43500.0
+New credit,Remaining debt home,BANK_DECLINED,2016-10,4,17500.0
+New credit,Remaining debt home,BANK_DECLINED,2016-11,6,22500.0
+New credit,Remaining debt home,BANK_DECLINED,2016-12,1,8000.0
+New credit,Remaining debt home,CUSTOMER_CANCELLED,2016-01,20,24000.0
+New credit,Remaining debt home,CUSTOMER_CANCELLED,2016-02,18,22000.0
+New credit,Remaining debt home,CUSTOMER_CANCELLED,2016-03,25,20000.0
+New credit,Remaining debt home,CUSTOMER_CANCELLED,2016-04,20,20500.0
+New credit,Remaining debt home,CUSTOMER_CANCELLED,2016-05,18,27725.0
+New credit,Remaining debt home,CUSTOMER_CANCELLED,2016-06,19,15000.0
+New credit,Remaining debt home,CUSTOMER_CANCELLED,2016-07,16,20000.0
+New credit,Remaining debt home,CUSTOMER_CANCELLED,2016-08,18,26500.0
+New credit,Remaining debt home,CUSTOMER_CANCELLED,2016-09,21,25000.0
+New credit,Remaining debt home,CUSTOMER_CANCELLED,2016-10,24,18250.0
+New credit,Remaining debt home,CUSTOMER_CANCELLED,2016-11,25,16500.0
+New credit,Remaining debt home,CUSTOMER_CANCELLED,2016-12,17,20000.0
+New credit,Remaining debt home,POSITIVE_OUTCOME,2016-01,40,23500.0
+New credit,Remaining debt home,POSITIVE_OUTCOME,2016-02,35,17500.0
+New credit,Remaining debt home,POSITIVE_OUTCOME,2016-03,44,20500.0
+New credit,Remaining debt home,POSITIVE_OUTCOME,2016-04,42,15000.0
+New credit,Remaining debt home,POSITIVE_OUTCOME,2016-05,27,20000.0
+New credit,Remaining debt home,POSITIVE_OUTCOME,2016-06,58,17250.0
+New credit,Remaining debt home,POSITIVE_OUTCOME,2016-07,42,17500.0
+New credit,Remaining debt home,POSITIVE_OUTCOME,2016-08,46,15000.0
+New credit,Remaining debt home,POSITIVE_OUTCOME,2016-09,57,20000.0
+New credit,Remaining debt home,POSITIVE_OUTCOME,2016-10,43,23000.0
+New credit,Remaining debt home,POSITIVE_OUTCOME,2016-11,50,21000.0
+New credit,Remaining debt home,POSITIVE_OUTCOME,2016-12,47,20000.0
+New credit,Remaining debt home,UNCLASSIFIED,2016-11,3,15000.0
+New credit,Remaining debt home,UNCLASSIFIED,2016-12,4,18000.0
+New credit,Tax payments,BANK_DECLINED,2016-02,1,13000.0
+New credit,Tax payments,BANK_DECLINED,2016-03,4,11500.0
+New credit,Tax payments,BANK_DECLINED,2016-04,2,10000.0
+New credit,Tax payments,BANK_DECLINED,2016-05,1,12000.0
+New credit,Tax payments,BANK_DECLINED,2016-06,3,15000.0
+New credit,Tax payments,BANK_DECLINED,2016-07,2,9125.0
+New credit,Tax payments,BANK_DECLINED,2016-08,5,5000.0
+New credit,Tax payments,BANK_DECLINED,2016-09,4,10000.0
+New credit,Tax payments,BANK_DECLINED,2016-10,2,12500.0
+New credit,Tax payments,BANK_DECLINED,2016-11,1,50000.0
+New credit,Tax payments,CUSTOMER_CANCELLED,2016-01,6,7750.0
+New credit,Tax payments,CUSTOMER_CANCELLED,2016-02,4,5000.0
+New credit,Tax payments,CUSTOMER_CANCELLED,2016-03,2,7875.0
+New credit,Tax payments,CUSTOMER_CANCELLED,2016-04,1,15000.0
+New credit,Tax payments,CUSTOMER_CANCELLED,2016-05,2,5000.0
+New credit,Tax payments,CUSTOMER_CANCELLED,2016-06,3,23700.0
+New credit,Tax payments,CUSTOMER_CANCELLED,2016-07,5,6000.0
+New credit,Tax payments,CUSTOMER_CANCELLED,2016-08,4,8500.0
+New credit,Tax payments,CUSTOMER_CANCELLED,2016-09,7,15000.0
+New credit,Tax payments,CUSTOMER_CANCELLED,2016-10,6,5000.0
+New credit,Tax payments,CUSTOMER_CANCELLED,2016-11,3,22500.0
+New credit,Tax payments,CUSTOMER_CANCELLED,2016-12,2,12500.0
+New credit,Tax payments,POSITIVE_OUTCOME,2016-01,6,6150.0
+New credit,Tax payments,POSITIVE_OUTCOME,2016-02,3,6000.0
+New credit,Tax payments,POSITIVE_OUTCOME,2016-03,3,6500.0
+New credit,Tax payments,POSITIVE_OUTCOME,2016-04,6,6250.0
+New credit,Tax payments,POSITIVE_OUTCOME,2016-05,4,8500.0
+New credit,Tax payments,POSITIVE_OUTCOME,2016-06,10,7500.0
+New credit,Tax payments,POSITIVE_OUTCOME,2016-07,3,20000.0
+New credit,Tax payments,POSITIVE_OUTCOME,2016-08,2,9750.0
+New credit,Tax payments,POSITIVE_OUTCOME,2016-09,5,12500.0
+New credit,Tax payments,POSITIVE_OUTCOME,2016-10,7,10000.0
+New credit,Tax payments,POSITIVE_OUTCOME,2016-11,3,9500.0
+New credit,Tax payments,POSITIVE_OUTCOME,2016-12,4,11000.0
+New credit,Unknown,BANK_DECLINED,2016-01,13,0.0
+New credit,Unknown,BANK_DECLINED,2016-02,12,0.0
+New credit,Unknown,BANK_DECLINED,2016-03,15,0.0
+New credit,Unknown,BANK_DECLINED,2016-04,10,0.0
+New credit,Unknown,BANK_DECLINED,2016-05,16,0.0
+New credit,Unknown,BANK_DECLINED,2016-06,37,0.0
+New credit,Unknown,BANK_DECLINED,2016-07,27,0.0
+New credit,Unknown,BANK_DECLINED,2016-08,7,0.0
+New credit,Unknown,BANK_DECLINED,2016-09,9,0.0
+New credit,Unknown,BANK_DECLINED,2016-10,7,0.0
+New credit,Unknown,BANK_DECLINED,2016-11,10,0.0
+New credit,Unknown,BANK_DECLINED,2016-12,10,0.0
+New credit,Unknown,CUSTOMER_CANCELLED,2016-01,27,0.0
+New credit,Unknown,CUSTOMER_CANCELLED,2016-02,45,0.0
+New credit,Unknown,CUSTOMER_CANCELLED,2016-03,48,0.0
+New credit,Unknown,CUSTOMER_CANCELLED,2016-04,53,0.0
+New credit,Unknown,CUSTOMER_CANCELLED,2016-05,43,0.0
+New credit,Unknown,CUSTOMER_CANCELLED,2016-06,56,0.0
+New credit,Unknown,CUSTOMER_CANCELLED,2016-07,63,0.0
+New credit,Unknown,CUSTOMER_CANCELLED,2016-08,74,0.0
+New credit,Unknown,CUSTOMER_CANCELLED,2016-09,48,0.0
+New credit,Unknown,CUSTOMER_CANCELLED,2016-10,38,0.0
+New credit,Unknown,CUSTOMER_CANCELLED,2016-11,42,0.0
+New credit,Unknown,CUSTOMER_CANCELLED,2016-12,22,0.0
+New credit,Unknown,POSITIVE_OUTCOME,2016-01,76,0.0
+New credit,Unknown,POSITIVE_OUTCOME,2016-02,82,0.0
+New credit,Unknown,POSITIVE_OUTCOME,2016-03,84,0.0
+New credit,Unknown,POSITIVE_OUTCOME,2016-04,87,0.0
+New credit,Unknown,POSITIVE_OUTCOME,2016-05,95,0.0
+New credit,Unknown,POSITIVE_OUTCOME,2016-06,168,0.0
+New credit,Unknown,POSITIVE_OUTCOME,2016-07,138,0.0
+New credit,Unknown,POSITIVE_OUTCOME,2016-08,82,0.0
+New credit,Unknown,POSITIVE_OUTCOME,2016-09,83,0.0
+New credit,Unknown,POSITIVE_OUTCOME,2016-10,84,0.0
+New credit,Unknown,POSITIVE_OUTCOME,2016-11,89,0.0
+New credit,Unknown,POSITIVE_OUTCOME,2016-12,63,0.0
+New credit,Unknown,UNCLASSIFIED,2016-11,1,0.0
+New credit,Unknown,UNCLASSIFIED,2016-12,1,0.0

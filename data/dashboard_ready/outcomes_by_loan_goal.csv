@@ -1,0 +1,49 @@
+loan_goal,outcome_label,applications
+Boat,BANK_DECLINED,11
+Boat,CUSTOMER_CANCELLED,75
+Boat,POSITIVE_OUTCOME,115
+Business goal,BANK_DECLINED,9
+Business goal,CUSTOMER_CANCELLED,13
+Business goal,POSITIVE_OUTCOME,8
+Car,BANK_DECLINED,1123
+Car,CUSTOMER_CANCELLED,3397
+Car,POSITIVE_OUTCOME,4787
+Car,UNCLASSIFIED,21
+Caravan / Camper,BANK_DECLINED,23
+Caravan / Camper,CUSTOMER_CANCELLED,136
+Caravan / Camper,POSITIVE_OUTCOME,210
+Debt restructuring,CUSTOMER_CANCELLED,2
+Existing loan takeover,BANK_DECLINED,787
+Existing loan takeover,CUSTOMER_CANCELLED,1713
+Existing loan takeover,POSITIVE_OUTCOME,3074
+Existing loan takeover,UNCLASSIFIED,27
+Extra spending limit,BANK_DECLINED,93
+Extra spending limit,CUSTOMER_CANCELLED,199
+Extra spending limit,POSITIVE_OUTCOME,331
+Extra spending limit,UNCLASSIFIED,2
+Home improvement,BANK_DECLINED,837
+Home improvement,CUSTOMER_CANCELLED,2318
+Home improvement,POSITIVE_OUTCOME,4491
+Home improvement,UNCLASSIFIED,23
+Motorcycle,BANK_DECLINED,34
+Motorcycle,CUSTOMER_CANCELLED,103
+Motorcycle,POSITIVE_OUTCOME,138
+Not speficied,BANK_DECLINED,147
+Not speficied,CUSTOMER_CANCELLED,472
+Not speficied,POSITIVE_OUTCOME,439
+Not speficied,UNCLASSIFIED,7
+"Other, see explanation",BANK_DECLINED,406
+"Other, see explanation",CUSTOMER_CANCELLED,1060
+"Other, see explanation",POSITIVE_OUTCOME,1510
+"Other, see explanation",UNCLASSIFIED,9
+Remaining debt home,BANK_DECLINED,46
+Remaining debt home,CUSTOMER_CANCELLED,245
+Remaining debt home,POSITIVE_OUTCOME,544
+Remaining debt home,UNCLASSIFIED,7
+Tax payments,BANK_DECLINED,28
+Tax payments,CUSTOMER_CANCELLED,52
+Tax payments,POSITIVE_OUTCOME,72
+Unknown,BANK_DECLINED,208
+Unknown,CUSTOMER_CANCELLED,646
+Unknown,POSITIVE_OUTCOME,1509
+Unknown,UNCLASSIFIED,2

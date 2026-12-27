@@ -1,0 +1,166 @@
+event_origin,activity,next_origin,next_activity,transitions
+Offer,O_Create Offer,Offer,O_Created,42995
+Workflow,W_Validate application,Application,A_Validating,38816
+Offer,O_Created,Offer,O_Sent (mail and online),35604
+Workflow,W_Call after offers,Application,A_Complete,31362
+Workflow,W_Complete application,Workflow,W_Call after offers,31362
+Offer,O_Sent (mail and online),Workflow,W_Complete application,30912
+Application,A_Complete,Workflow,W_Call after offers,30396
+Application,A_Accepted,Offer,O_Create Offer,29966
+Workflow,W_Complete application,Application,A_Concept,28120
+Workflow,W_Call incomplete files,Application,A_Incomplete,23055
+Workflow,W_Validate application,Workflow,W_Call incomplete files,23052
+Application,A_Incomplete,Workflow,W_Call incomplete files,22277
+Application,A_Concept,Workflow,W_Complete application,22264
+Workflow,W_Complete application,Application,A_Accepted,22249
+Workflow,W_Call after offers,Workflow,W_Validate application,21880
+Offer,O_Returned,Workflow,W_Validate application,21235
+Application,A_Validating,Offer,O_Returned,20673
+Application,A_Submitted,Workflow,W_Handle leads,20423
+Application,A_Create Application,Application,A_Submitted,20423
+Workflow,W_Handle leads,Workflow,W_Complete application,20423
+Application,A_Validating,Workflow,W_Validate application,17925
+Offer,O_Accepted,Application,A_Pending,17228
+Workflow,W_Call incomplete files,Workflow,W_Validate application,16929
+Application,A_Pending,Workflow,W_Validate application,12291
+Workflow,W_Validate application,Offer,O_Accepted,11738
+Application,A_Cancelled,Offer,O_Cancelled,10270
+Offer,O_Cancelled,Workflow,W_Call after offers,9659
+Application,A_Concept,Application,A_Accepted,9231
+Workflow,W_Call after offers,Application,A_Cancelled,8539
+Application,A_Create Application,Workflow,W_Complete application,7697
+Application,A_Pending,Workflow,W_Call incomplete files,4935
+Workflow,W_Call incomplete files,Offer,O_Accepted,4783
+Workflow,W_Call after offers,Offer,O_Create Offer,3931
+Offer,O_Created,Offer,O_Create Offer,3887
+Application,A_Denied,Offer,O_Refused,3720
+Offer,O_Sent (mail and online),Workflow,W_Call after offers,3451
+Application,A_Create Application,Application,A_Concept,3389
+Offer,O_Refused,Workflow,W_Validate application,3289
+Workflow,W_Validate application,Application,A_Denied,3254
+Workflow,W_Validate application,Offer,O_Cancelled,3026
+Offer,O_Created,Offer,O_Sent (online only),1895
+Workflow,W_Call incomplete files,Offer,O_Create Offer,1819
+Workflow,W_Complete application,Offer,O_Create Offer,1575
+Application,A_Accepted,Workflow,W_Complete application,1538
+Offer,O_Returned,Workflow,W_Call incomplete files,1536
+Workflow,W_Call incomplete files,Offer,O_Cancelled,1529
+Workflow,W_Validate application,Offer,O_Returned,923
+Offer,O_Cancelled,Workflow,W_Call incomplete files,920
+Workflow,W_Call incomplete files,Application,A_Cancelled,871
+Offer,O_Sent (online only),Workflow,W_Call incomplete files,868
+Offer,O_Sent (mail and online),Workflow,W_Call incomplete files,748
+Application,A_Incomplete,Offer,O_Returned,746
+Offer,O_Created,Workflow,W_Complete application,722
+Workflow,W_Call incomplete files,Offer,O_Returned,721
+Offer,O_Created,Offer,O_Cancelled,704
+Offer,O_Cancelled,Offer,O_Create Offer,688
+Workflow,W_Complete application,Offer,O_Sent (mail and online),596
+Offer,O_Sent (mail and online),Application,A_Cancelled,546
+Application,A_Complete,Offer,O_Create Offer,521
+Offer,O_Returned,Offer,O_Accepted,483
+Offer,O_Sent (online only),Workflow,W_Complete application,450
+Offer,O_Sent (mail and online),Offer,O_Create Offer,406
+Offer,O_Sent (mail and online),Offer,O_Cancelled,363
+Offer,O_Cancelled,Offer,O_Sent (mail and online),332
+Offer,O_Sent (online only),Workflow,W_Call after offers,300
+Application,A_Complete,Offer,O_Cancelled,287
+Workflow,W_Validate application,Workflow,W_Assess potential fraud,248
+Workflow,W_Call after offers,Offer,O_Cancelled,208
+Application,A_Validating,Offer,O_Accepted,198
+Offer,O_Refused,Workflow,W_Call incomplete files,195
+Workflow,W_Call incomplete files,Application,A_Denied,186
+Workflow,W_Assess potential fraud,Workflow,W_Validate application,166
+Offer,O_Cancelled,Application,A_Cancelled,166
+Offer,O_Cancelled,Workflow,W_Complete application,125
+Offer,O_Sent (online only),Offer,O_Returned,122
+Offer,O_Refused,Workflow,W_Call after offers,109
+Workflow,W_Validate application,Offer,O_Create Offer,104
+Application,A_Cancelled,Workflow,W_Call after offers,103
+Workflow,W_Assess potential fraud,Application,A_Denied,102
+Offer,O_Refused,Workflow,W_Assess potential fraud,102
+Offer,O_Cancelled,Workflow,W_Validate application,101
+Offer,O_Sent (mail and online),Offer,O_Returned,100
+Offer,O_Sent (online only),Offer,O_Create Offer,88
+Workflow,W_Call after offers,Application,A_Denied,85
+Offer,O_Created,Application,A_Cancelled,79
+Workflow,W_Validate application,Application,A_Cancelled,78
+Workflow,W_Shortened completion ,Workflow,W_Call after offers,68
+Application,A_Complete,Application,A_Cancelled,57
+Workflow,W_Complete application,Offer,O_Cancelled,56
+Offer,O_Created,Workflow,W_Call after offers,46
+Application,A_Complete,Workflow,W_Shortened completion ,45
+Offer,O_Sent (online only),Application,A_Cancelled,45
+Offer,O_Sent (mail and online),Workflow,W_Validate application,45
+Application,A_Cancelled,Workflow,W_Call incomplete files,41
+Workflow,W_Complete application,Application,A_Cancelled,40
+Application,A_Complete,Offer,O_Sent (mail and online),39
+Offer,O_Cancelled,Application,A_Denied,29
+Workflow,W_Shortened completion ,Application,A_Accepted,29
+Offer,O_Sent (online only),Workflow,W_Validate application,28
+Offer,O_Created,Workflow,W_Call incomplete files,28
+Offer,O_Sent (online only),Offer,O_Cancelled,27
+Workflow,W_Call after offers,Workflow,W_Shortened completion ,26
+Offer,O_Returned,Application,A_Denied,25
+Workflow,W_Complete application,Workflow,W_Shortened completion ,25
+Offer,O_Refused,Workflow,W_Complete application,25
+Workflow,W_Assess potential fraud,Workflow,W_Handle leads,22
+Workflow,W_Handle leads,Workflow,W_Assess potential fraud,22
+Application,A_Incomplete,Offer,O_Accepted,19
+Workflow,W_Call after offers,Workflow,W_Assess potential fraud,18
+Offer,O_Created,Application,A_Denied,18
+Workflow,W_Complete application,Offer,O_Sent (online only),16
+Workflow,W_Call incomplete files,Offer,O_Sent (online only),15
+Application,A_Complete,Application,A_Denied,15
+Application,A_Cancelled,Workflow,W_Complete application,14
+Workflow,W_Call after offers,Offer,O_Sent (mail and online),14
+Application,A_Concept,Workflow,W_Shortened completion ,14
+Workflow,W_Call incomplete files,Workflow,W_Assess potential fraud,13
+Workflow,W_Complete application,Workflow,W_Assess potential fraud,13
+Workflow,W_Shortened completion ,Workflow,W_Complete application,12
+Application,A_Validating,Application,A_Denied,12
+Workflow,W_Assess potential fraud,Workflow,W_Call after offers,12
+Workflow,W_Assess potential fraud,Workflow,W_Complete application,12
+Offer,O_Cancelled,Offer,O_Sent (online only),11
+Application,A_Denied,Workflow,W_Complete application,11
+Application,A_Denied,Workflow,W_Call incomplete files,10
+Application,A_Denied,Workflow,W_Call after offers,9
+Offer,O_Created,Workflow,W_Validate application,9
+Workflow,W_Complete application,Application,A_Denied,9
+Application,A_Incomplete,Application,A_Denied,9
+Offer,O_Sent (mail and online),Application,A_Denied,8
+Workflow,W_Call incomplete files,Offer,O_Sent (mail and online),8
+Application,A_Validating,Application,A_Cancelled,6
+Application,A_Accepted,Workflow,W_Shortened completion ,5
+Workflow,W_Call incomplete files,Workflow,W_Call after offers,5
+Offer,O_Returned,Application,A_Cancelled,4
+Offer,O_Sent (online only),Offer,O_Accepted,3
+Workflow,W_Shortened completion ,Offer,O_Create Offer,3
+Application,A_Cancelled,Workflow,W_Validate application,3
+Application,A_Incomplete,Offer,O_Create Offer,3
+Offer,O_Created,Workflow,W_Shortened completion ,3
+Offer,O_Cancelled,Offer,O_Returned,3
+Workflow,W_Validate application,Workflow,W_Personal Loan collection,2
+Application,A_Pending,Workflow,W_Call after offers,2
+Application,A_Denied,Workflow,W_Validate application,2
+Application,A_Complete,Offer,O_Sent (online only),2
+Offer,O_Returned,Offer,O_Cancelled,2
+Application,A_Validating,Offer,O_Create Offer,2
+Workflow,W_Call after offers,Offer,O_Accepted,2
+Offer,O_Returned,Offer,O_Create Offer,2
+Workflow,W_Validate application,Workflow,W_Shortened completion ,2
+Workflow,W_Shortened completion ,Workflow,W_Validate application,2
+Workflow,W_Shortened completion ,Offer,O_Sent (mail and online),2
+Application,A_Incomplete,Workflow,W_Shortened completion ,1
+Offer,O_Returned,Workflow,W_Call after offers,1
+Offer,O_Cancelled,Workflow,W_Shortened completion ,1
+Offer,O_Cancelled,Offer,O_Accepted,1
+Offer,O_Sent (mail and online),Offer,O_Accepted,1
+Offer,O_Sent (online only),Offer,O_Sent (mail and online),1
+Offer,O_Sent (online only),Application,A_Denied,1
+Offer,O_Sent (mail and online),Offer,O_Sent (online only),1
+Workflow,W_Call after offers,Offer,O_Returned,1
+Workflow,W_Call incomplete files,Workflow,W_Personal Loan collection,1
+Workflow,W_Personal Loan collection,Workflow,W_Validate application,1
+Workflow,W_Shortened completion ,Workflow,W_Call incomplete files,1
+Workflow,W_Validate application,Offer,O_Sent (online only),1

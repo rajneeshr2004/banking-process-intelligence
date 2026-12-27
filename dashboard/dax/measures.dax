@@ -1,0 +1,45 @@
+Total Applications = SUM(Applications[applications])
+
+Positive Outcomes = CALCULATE([Total Applications], Applications[outcome_label] = "POSITIVE_OUTCOME")
+
+Customer Cancellations = CALCULATE([Total Applications], Applications[outcome_label] = "CUSTOMER_CANCELLED")
+
+Bank Declines = CALCULATE([Total Applications], Applications[outcome_label] = "BANK_DECLINED")
+
+Unclassified Applications = CALCULATE([Total Applications], Applications[outcome_label] = "UNCLASSIFIED")
+
+Positive Outcome Share = DIVIDE([Positive Outcomes], [Total Applications])
+
+Customer Cancellation Share = DIVIDE([Customer Cancellations], [Total Applications])
+
+Bank Decline Share = DIVIDE([Bank Declines], [Total Applications])
+
+Repeated Task Rate = MAX(Contact[multiple_task_rate_percent])
+
+Adjusted Odds Ratio = MAX('Models'[odds_ratio])
+
+Monthly Applications = SUM(Monthly[applications])
+
+Overall Median Queue Wait = MAX(SummaryMetrics[median_queue_wait_minutes])
+
+Overall Median Recorded Active = MAX(SummaryMetrics[median_recorded_active_minutes])
+
+Overall Median Task Elapsed = MAX(SummaryMetrics[median_task_elapsed_minutes])
+
+Transition Count = SUM(Transitions[transition_count])
+
+Total Inferred Workflow Tasks = SUM(Workflow[total_inferred_task_instances])
+
+Closed Workflow Tasks = SUM(Workflow[closed_task_instances])
+
+Unclosed Workflow Tasks = SUM(Workflow[unclosed_task_instances])
+
+Median Recorded Active Time = IF(HASONEVALUE(Workflow[activity]), MAX(Workflow[active_closed_started_median_minutes]), BLANK())
+
+Median Queue Wait = IF(HASONEVALUE(Workflow[activity]), MAX(Workflow[queue_closed_started_median_minutes]), BLANK())
+
+Median Task Elapsed Time = IF(HASONEVALUE(Workflow[activity]), MAX(Workflow[elapsed_closed_started_median_minutes]), BLANK())
+
+P90 Task Elapsed = IF(HASONEVALUE(Workflow[activity]), MAX(Workflow[elapsed_closed_started_p90_minutes]), BLANK())
+
+Median Suspension = IF(HASONEVALUE(Workflow[activity]), MAX(Workflow[suspension_cohort_median_minutes]), BLANK())

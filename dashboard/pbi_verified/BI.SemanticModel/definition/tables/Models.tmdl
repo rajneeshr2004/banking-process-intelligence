@@ -1,0 +1,69 @@
+table Models
+
+	column definition
+		dataType: string
+		sourceColumn: definition
+		summarizeBy: none
+
+	column activity
+		dataType: string
+		sourceColumn: activity
+		summarizeBy: none
+
+	column outcome_vs_reference
+		dataType: string
+		sourceColumn: outcome_vs_reference
+		summarizeBy: none
+
+	column predictor
+		dataType: string
+		sourceColumn: predictor
+		summarizeBy: none
+
+	column coefficient
+		dataType: double
+		sourceColumn: coefficient
+		summarizeBy: none
+
+	column odds_ratio
+		dataType: double
+		sourceColumn: odds_ratio
+		summarizeBy: none
+
+	column ci_95_lower
+		dataType: double
+		sourceColumn: ci_95_lower
+		summarizeBy: none
+
+	column ci_95_upper
+		dataType: double
+		sourceColumn: ci_95_upper
+		summarizeBy: none
+
+	column p_value
+		dataType: double
+		sourceColumn: p_value
+		summarizeBy: none
+
+	column model_converged
+		dataType: string
+		sourceColumn: model_converged
+		summarizeBy: none
+
+	column sample_size
+		dataType: int64
+		sourceColumn: sample_size
+		summarizeBy: none
+
+	measure 'Adjusted Odds Ratio' = MAX('Models'[odds_ratio])
+		formatString: 0.000
+
+	partition Models = m
+		mode: import
+		source =
+			let
+				Source = Csv.Document(File.Contents("C:\BankingProcessIntelligence\data\dashboard_ready\regression_robustness_comparison.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				Types = Table.TransformColumnTypes(Headers, {{"definition", type text}, {"activity", type text}, {"outcome_vs_reference", type text}, {"predictor", type text}, {"coefficient", type number}, {"odds_ratio", type number}, {"ci_95_lower", type number}, {"ci_95_upper", type number}, {"p_value", type number}, {"model_converged", type text}, {"sample_size", Int64.Type}}, "en-US")
+			in
+				Types

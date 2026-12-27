@@ -1,0 +1,151 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "4d224ce893b454bdba1b",
+  "position": {
+    "x": 24,
+    "y": 415,
+    "z": 6000,
+    "width": 1218,
+    "height": 280,
+    "tabOrder": 6000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Workflow"
+                    }
+                  },
+                  "Property": "activity"
+                }
+              },
+              "queryRef": "Workflow.activity",
+              "nativeQueryRef": "activity",
+              "active": true
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Workflow"
+                    }
+                  },
+                  "Property": "Total Inferred Workflow Tasks"
+                }
+              },
+              "queryRef": "Workflow.Total Inferred Workflow Tasks",
+              "nativeQueryRef": "Total Inferred Workflow Tasks",
+              "active": true
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Workflow"
+                    }
+                  },
+                  "Property": "Median Task Elapsed Time"
+                }
+              },
+              "queryRef": "Workflow.Median Task Elapsed Time",
+              "nativeQueryRef": "Median Task Elapsed Time",
+              "active": true
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Workflow"
+                    }
+                  },
+                  "Property": "P90 Task Elapsed"
+                }
+              },
+              "queryRef": "Workflow.P90 Task Elapsed",
+              "nativeQueryRef": "P90 Task Elapsed",
+              "active": true
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Workflow"
+                    }
+                  },
+                  "Property": "Median Queue Wait"
+                }
+              },
+              "queryRef": "Workflow.Median Queue Wait",
+              "nativeQueryRef": "Median Queue Wait",
+              "active": true
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Workflow"
+                    }
+                  },
+                  "Property": "Median Recorded Active Time"
+                }
+              },
+              "queryRef": "Workflow.Median Recorded Active Time",
+              "nativeQueryRef": "Median Recorded Active Time",
+              "active": true
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Workflow"
+                    }
+                  },
+                  "Property": "Median Suspension"
+                }
+              },
+              "queryRef": "Workflow.Median Suspension",
+              "nativeQueryRef": "Median Suspension",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "objects": {},
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Closed-task timing by activity (minutes)'"
+                }
+              }
+            },
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

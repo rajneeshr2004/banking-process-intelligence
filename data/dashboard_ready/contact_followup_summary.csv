@@ -1,0 +1,9 @@
+activity,outcome_label,applications,applications_with_multiple_tasks,median_task_instances,p90_task_instances,multiple_task_rate_percent
+W_Call after offers,BANK_DECLINED,3752,414,1.0,2.0,11.03
+W_Call after offers,CUSTOMER_CANCELLED,10431,1049,1.0,2.0,10.06
+W_Call after offers,POSITIVE_OUTCOME,17228,1734,1.0,2.0,10.07
+W_Call after offers,UNCLASSIFIED,98,90,2.0,2.0,91.84
+W_Call incomplete files,BANK_DECLINED,3752,355,0.0,1.0,9.46
+W_Call incomplete files,CUSTOMER_CANCELLED,10431,324,0.0,0.0,3.11
+W_Call incomplete files,POSITIVE_OUTCOME,17228,4981,1.0,2.0,28.91
+W_Call incomplete files,UNCLASSIFIED,98,26,0.0,2.0,26.53

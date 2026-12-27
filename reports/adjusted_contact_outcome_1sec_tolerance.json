@@ -1,0 +1,51 @@
+[
+    {
+        "activity": "W_Call after offers",
+        "eligible_applications": 31251,
+        "applications_with_one_qualifying_task": 28054,
+        "applications_with_two_or_more_qualifying_tasks": 3197,
+        "outcome_counts": {
+            "POSITIVE_OUTCOME": 17228,
+            "CUSTOMER_CANCELLED": 10308,
+            "BANK_DECLINED": 3715
+        },
+        "tasks_within_one_second_after_outcome": 9415,
+        "rare_loan_goals_pooled": [
+            "Business goal",
+            "Debt restructuring"
+        ],
+        "application_type_reference": "New credit",
+        "loan_goal_reference": "Car",
+        "outcome_reference": "POSITIVE_OUTCOME",
+        "requested_amount_zero_count": 3060,
+        "model_predictor_count": 17,
+        "model_converged": true,
+        "pseudo_r_squared": 0.018229975591303238,
+        "task_definition": "Unique workflow task instances scheduled on or before the application outcome and terminalized no later than one second after that outcome.",
+        "tolerance_seconds": 1
+    },
+    {
+        "activity": "W_Call incomplete files",
+        "eligible_applications": 14958,
+        "applications_with_one_qualifying_task": 9298,
+        "applications_with_two_or_more_qualifying_tasks": 5660,
+        "outcome_counts": {
+            "POSITIVE_OUTCOME": 12647,
+            "BANK_DECLINED": 1356,
+            "CUSTOMER_CANCELLED": 955
+        },
+        "tasks_within_one_second_after_outcome": 6063,
+        "rare_loan_goals_pooled": [
+            "Business goal"
+        ],
+        "application_type_reference": "New credit",
+        "loan_goal_reference": "Car",
+        "outcome_reference": "POSITIVE_OUTCOME",
+        "requested_amount_zero_count": 1629,
+        "model_predictor_count": 17,
+        "model_converged": true,
+        "pseudo_r_squared": 0.015261501330715133,
+        "task_definition": "Unique workflow task instances scheduled on or before the application outcome and terminalized no later than one second after that outcome.",
+        "tolerance_seconds": 1
+    }
+]

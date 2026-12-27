@@ -1,0 +1,40 @@
+table SummaryMetrics
+
+	column median_queue_wait_minutes
+		dataType: double
+		sourceColumn: median_queue_wait_minutes
+		summarizeBy: none
+
+	column median_recorded_active_minutes
+		dataType: double
+		sourceColumn: median_recorded_active_minutes
+		summarizeBy: none
+
+	column median_task_elapsed_minutes
+		dataType: double
+		sourceColumn: median_task_elapsed_minutes
+		summarizeBy: none
+
+	column closed_started_tasks
+		dataType: int64
+		sourceColumn: closed_started_tasks
+		summarizeBy: none
+
+	measure 'Overall Median Queue Wait' = MAX(SummaryMetrics[median_queue_wait_minutes])
+		formatString: #,##0.00
+
+	measure 'Overall Median Recorded Active' = MAX(SummaryMetrics[median_recorded_active_minutes])
+		formatString: #,##0.00
+
+	measure 'Overall Median Task Elapsed' = MAX(SummaryMetrics[median_task_elapsed_minutes])
+		formatString: #,##0.00
+
+	partition SummaryMetrics = m
+		mode: import
+		source =
+			let
+				Source = Csv.Document(File.Contents("C:\BankingProcessIntelligence\data\dashboard_ready\workflow_overall_medians.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				Types = Table.TransformColumnTypes(Headers, {{"median_queue_wait_minutes", type number}, {"median_recorded_active_minutes", type number}, {"median_task_elapsed_minutes", type number}, {"closed_started_tasks", Int64.Type}}, "en-US")
+			in
+				Types

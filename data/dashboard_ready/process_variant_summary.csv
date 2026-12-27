@@ -1,0 +1,21 @@
+application_event_sequence,applications
+A_Create Application > A_Submitted > A_Concept > A_Accepted > A_Complete > A_Cancelled,6840
+A_Create Application > A_Submitted > A_Concept > A_Accepted > A_Complete > A_Validating > A_Incomplete > A_Validating > A_Pending,2956
+A_Create Application > A_Concept > A_Accepted > A_Complete > A_Cancelled,2467
+A_Create Application > A_Submitted > A_Concept > A_Accepted > A_Complete > A_Validating > A_Pending,2301
+A_Create Application > A_Concept > A_Accepted > A_Complete > A_Validating > A_Pending,2280
+A_Create Application > A_Concept > A_Accepted > A_Complete > A_Validating > A_Incomplete > A_Validating > A_Pending,2134
+A_Create Application > A_Submitted > A_Concept > A_Accepted > A_Complete > A_Validating > A_Incomplete > A_Pending,1674
+A_Create Application > A_Submitted > A_Concept > A_Accepted > A_Complete > A_Validating > A_Denied,1660
+A_Create Application > A_Submitted > A_Concept > A_Accepted > A_Complete > A_Validating > A_Incomplete > A_Validating > A_Incomplete > A_Validating > A_Pending,1130
+A_Create Application > A_Submitted > A_Concept > A_Accepted > A_Complete > A_Validating > A_Incomplete > A_Validating > A_Incomplete > A_Pending,1075
+A_Create Application > A_Concept > A_Accepted > A_Complete > A_Validating > A_Incomplete > A_Pending,900
+A_Create Application > A_Concept > A_Accepted > A_Complete > A_Validating > A_Incomplete > A_Validating > A_Incomplete > A_Validating > A_Pending,736
+A_Create Application > A_Submitted > A_Concept > A_Accepted > A_Complete > A_Validating > A_Incomplete > A_Validating > A_Denied,582
+A_Create Application > A_Concept > A_Accepted > A_Complete > A_Validating > A_Denied,567
+A_Create Application > A_Concept > A_Accepted > A_Complete > A_Validating > A_Incomplete > A_Validating > A_Incomplete > A_Pending,525
+A_Create Application > A_Submitted > A_Concept > A_Accepted > A_Complete > A_Validating > A_Incomplete > A_Cancelled,397
+A_Create Application > A_Submitted > A_Concept > A_Accepted > A_Complete > A_Validating > A_Incomplete > A_Validating > A_Incomplete > A_Validating > A_Incomplete > A_Pending,366
+A_Create Application > A_Submitted > A_Concept > A_Accepted > A_Complete > A_Validating > A_Incomplete > A_Validating > A_Incomplete > A_Validating > A_Incomplete > A_Validating > A_Pending,302
+A_Create Application > A_Concept > A_Accepted > A_Complete > A_Validating > A_Incomplete > A_Validating > A_Denied,289
+A_Create Application > A_Concept > A_Accepted > A_Complete > A_Validating > A_Incomplete > A_Validating > A_Incomplete > A_Validating > A_Incomplete > A_Validating > A_Pending,229

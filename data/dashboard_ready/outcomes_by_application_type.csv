@@ -1,0 +1,9 @@
+application_type,outcome_label,applications
+Limit raise,BANK_DECLINED,213
+Limit raise,CUSTOMER_CANCELLED,689
+Limit raise,POSITIVE_OUTCOME,2485
+Limit raise,UNCLASSIFIED,2
+New credit,BANK_DECLINED,3539
+New credit,CUSTOMER_CANCELLED,9742
+New credit,POSITIVE_OUTCOME,14743
+New credit,UNCLASSIFIED,96
